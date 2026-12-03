@@ -1,0 +1,2687 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Velvet Burn 30 — Siết Cơ, Đốt Mỡ & Massage</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Be Vietnam Pro & Playfair Display -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Be Vietnam Pro"', 'sans-serif'],
+            serif: ['"Playfair Display"', 'serif'],
+          },
+          colors: {
+            wine: {
+              950: '#0b0508',
+              900: '#1c060e',
+              800: '#3b0918',
+              700: '#5e1128',
+              600: '#7d1938',
+            },
+            mauve: '#c27ba0',
+            gold: {
+              300: '#f5d78e',
+              400: '#e6c164',
+              500: '#d4af37',
+              600: '#aa8622',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* =========================================================
+       VELVET BURN 30 — LUXURY FLUID SILK & MARBLE THEME
+       ========================================================= */
+    :root {
+      --bg-obsidian: #0b0508;
+      --wine-deep: #3b0918;
+      --wine-rich: #5e1128;
+      --mauve: #c27ba0;
+      --gold: #d4af37;
+      --gold-light: #f5d78e;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', sans-serif;
+      background-color: var(--bg-obsidian);
+      color: #f8eff2;
+      margin: 0;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Animated Fluid Wine / Black / Mauve / Gold Marble Mesh */
+    .velvet-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(circle at 12% 18%, rgba(94, 17, 40, 0.85) 0%, transparent 48%),
+        radial-gradient(circle at 86% 12%, rgba(194, 123, 160, 0.28) 0%, transparent 42%),
+        radial-gradient(circle at 75% 82%, rgba(59, 9, 24, 0.9) 0%, transparent 52%),
+        radial-gradient(circle at 22% 85%, rgba(212, 175, 55, 0.14) 0%, transparent 40%),
+        linear-gradient(135deg, #0b0508 0%, #240610 45%, #120409 100%);
+      background-size: 140% 140%;
+      animation: silkFlow 18s ease-in-out infinite alternate;
+    }
+
+    @keyframes silkFlow {
+      0% { background-position: 0% 0%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 20% 100%; }
+    }
+
+    /* Floating Golden Sparkle Particles */
+    .sparkle-layer {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .sparkle-dot {
+      position: absolute;
+      border-radius: 9999px;
+      background: radial-gradient(circle, #f5d78e 0%, rgba(212, 175, 55, 0) 70%);
+      opacity: 0;
+      animation: floatSparkle var(--dur, 9s) ease-in-out infinite;
+      animation-delay: var(--delay, 0s);
+    }
+
+    @keyframes floatSparkle {
+      0% { transform: translateY(20px) scale(0.4); opacity: 0; }
+      35% { opacity: 0.75; }
+      70% { opacity: 0.35; }
+      100% { transform: translateY(-70px) scale(1.1); opacity: 0; }
+    }
+
+    /* Gold-veined Glassmorphism Cards */
+    .glass-card {
+      background: rgba(22, 8, 14, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(212, 175, 55, 0.28);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(245, 215, 142, 0.12);
+    }
+
+    .glass-card-soft {
+      background: rgba(34, 11, 21, 0.56);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(212, 175, 55, 0.18);
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(120deg, #f5d78e 0%, #d4af37 45%, #fff2c6 75%, #c99d2e 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #d4af37 0%, #f5d78e 50%, #b88e24 100%);
+      color: #1a070d;
+      font-weight: 700;
+      box-shadow: 0 6px 20px rgba(212, 175, 55, 0.28);
+      transition: transform 0.18s ease, box-shadow 0.18s ease;
+    }
+    .btn-gold:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 24px rgba(212, 175, 55, 0.42);
+    }
+    .btn-gold:active {
+      transform: scale(0.97);
+    }
+
+    .btn-wine {
+      background: linear-gradient(135deg, #5e1128 0%, #3b0918 100%);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      color: #f5d78e;
+      transition: all 0.18s ease;
+    }
+    .btn-wine:hover {
+      border-color: rgba(245, 215, 142, 0.8);
+      background: linear-gradient(135deg, #741633 0%, #4b0c1f 100%);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: rgba(11, 5, 8, 0.4); }
+    ::-webkit-scrollbar-thumb { background: rgba(212, 175, 55, 0.35); border-radius: 99px; }
+
+    /* =========================================================
+       COACH SVG ARTICULATED ANIMATIONS (ALL MOVEMENTS)
+       ========================================================= */
+    .coach-svg {
+      overflow: visible;
+    }
+    .coach-svg .rig-root { transform-origin: 100px 135px; }
+    .coach-svg .part-head { transform-origin: 100px 72px; }
+    .coach-svg .part-arm-l { transform-origin: 72px 102px; }
+    .coach-svg .part-arm-r { transform-origin: 128px 102px; }
+    .coach-svg .part-leg-l { transform-origin: 85px 148px; }
+    .coach-svg .part-leg-r { transform-origin: 115px 148px; }
+    .coach-svg .flame-fx { transform-origin: 100px 42px; animation: flameFlicker 0.45s ease-in-out infinite alternate; }
+
+    @keyframes flameFlicker {
+      0% { transform: scaleY(0.94) scaleX(1.03) rotate(-2deg); opacity: 0.92; }
+      100% { transform: scaleY(1.1) scaleX(0.95) rotate(2deg); opacity: 1; }
+    }
+
+    /* Idle */
+    .anim-idle .rig-root { animation: kIdle 2.2s ease-in-out infinite; }
+    @keyframes kIdle {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    /* Jumping Jack */
+    .anim-jumping_jack .rig-root { animation: kJackBody 0.75s ease-in-out infinite; }
+    .anim-jumping_jack .part-arm-l { animation: kJackArmL 0.75s ease-in-out infinite; }
+    .anim-jumping_jack .part-arm-r { animation: kJackArmR 0.75s ease-in-out infinite; }
+    .anim-jumping_jack .part-leg-l { animation: kJackLegL 0.75s ease-in-out infinite; }
+    .anim-jumping_jack .part-leg-r { animation: kJackLegR 0.75s ease-in-out infinite; }
+    @keyframes kJackBody { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }
+    @keyframes kJackArmL { 0%, 100% { transform: rotate(10deg); } 50% { transform: rotate(145deg); } }
+    @keyframes kJackArmR { 0%, 100% { transform: rotate(-10deg); } 50% { transform: rotate(-145deg); } }
+    @keyframes kJackLegL { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(26deg); } }
+    @keyframes kJackLegR { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-26deg); } }
+
+    /* Squat */
+    .anim-squat .rig-root { animation: kSquatBody 1.5s ease-in-out infinite; }
+    .anim-squat .part-arm-l { animation: kSquatArmL 1.5s ease-in-out infinite; }
+    .anim-squat .part-arm-r { animation: kSquatArmR 1.5s ease-in-out infinite; }
+    .anim-squat .part-leg-l { animation: kSquatLegL 1.5s ease-in-out infinite; }
+    .anim-squat .part-leg-r { animation: kSquatLegR 1.5s ease-in-out infinite; }
+    @keyframes kSquatBody { 0%, 100% { transform: translateY(0) scaleY(1); } 50% { transform: translateY(22px) scaleY(0.86); } }
+    @keyframes kSquatArmL { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(75deg); } }
+    @keyframes kSquatArmR { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-75deg); } }
+    @keyframes kSquatLegL { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(22deg) translateY(-6px); } }
+    @keyframes kSquatLegR { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-22deg) translateY(-6px); } }
+
+    /* Lunge */
+    .anim-lunge .rig-root { animation: kLungeBody 1.6s ease-in-out infinite; }
+    .anim-lunge .part-leg-l { animation: kLungeLegL 1.6s ease-in-out infinite; }
+    .anim-lunge .part-leg-r { animation: kLungeLegR 1.6s ease-in-out infinite; }
+    .anim-lunge .part-arm-l { animation: kLungeArm 1.6s ease-in-out infinite; }
+    @keyframes kLungeBody { 0%, 100% { transform: translateY(0); } 45%, 55% { transform: translateY(18px); } }
+    @keyframes kLungeLegL { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(35deg) translateX(-8px); } }
+    @keyframes kLungeLegR { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-38deg) translateX(8px); } }
+    @keyframes kLungeArm { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(35deg); } }
+
+    /* Plank */
+    .anim-plank .rig-root { animation: kPlank 2s ease-in-out infinite; }
+    .anim-plank .part-arm-l { transform: rotate(75deg); }
+    .anim-plank .part-arm-r { transform: rotate(-75deg); }
+    @keyframes kPlank {
+      0%, 100% { transform: translate(0px, 16px) rotate(-84deg) scale(0.95); }
+      50% { transform: translate(0px, 12px) rotate(-82deg) scale(0.97); }
+    }
+
+    /* Pushup */
+    .anim-pushup .rig-root { animation: kPushup 1.4s ease-in-out infinite; }
+    .anim-pushup .part-arm-l { animation: kPushArmL 1.4s ease-in-out infinite; }
+    .anim-pushup .part-arm-r { animation: kPushArmR 1.4s ease-in-out infinite; }
+    @keyframes kPushup {
+      0%, 100% { transform: translate(0px, 6px) rotate(-78deg) scale(0.94); }
+      50% { transform: translate(0px, 26px) rotate(-86deg) scale(0.94); }
+    }
+    @keyframes kPushArmL { 0%, 100% { transform: rotate(80deg); } 50% { transform: rotate(125deg); } }
+    @keyframes kPushArmR { 0%, 100% { transform: rotate(-80deg); } 50% { transform: rotate(-125deg); } }
+
+    /* Mountain Climber */
+    .anim-mountain_climber .rig-root { transform: translate(0px, 14px) rotate(-78deg) scale(0.94); }
+    .anim-mountain_climber .part-arm-l { transform: rotate(85deg); }
+    .anim-mountain_climber .part-arm-r { transform: rotate(-85deg); }
+    .anim-mountain_climber .part-leg-l { animation: kClimbL 0.65s linear infinite; }
+    .anim-mountain_climber .part-leg-r { animation: kClimbR 0.65s linear infinite; }
+    @keyframes kClimbL { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(52deg) translateY(-10px); } }
+    @keyframes kClimbR { 0%, 100% { transform: rotate(-52deg) translateY(-10px); } 50% { transform: rotate(0deg); } }
+
+    /* Crunch */
+    .anim-crunch .rig-root { transform: translate(0px, 20px) rotate(80deg) scale(0.94); }
+    .anim-crunch .part-head { animation: kCrunchHead 1.3s ease-in-out infinite; }
+    .anim-crunch .part-arm-l { animation: kCrunchArm 1.3s ease-in-out infinite; }
+    .anim-crunch .part-arm-r { animation: kCrunchArm 1.3s ease-in-out infinite; }
+    .anim-crunch .part-leg-l { transform: rotate(-35deg); }
+    .anim-crunch .part-leg-r { transform: rotate(-28deg); }
+    @keyframes kCrunchHead { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(-32deg) translateY(-8px); } }
+    @keyframes kCrunchArm { 0%, 100% { transform: rotate(20deg); } 50% { transform: rotate(-30deg); } }
+
+    /* Bicycle Crunch */
+    .anim-bicycle_crunch .rig-root { transform: translate(0px, 20px) rotate(82deg) scale(0.94); }
+    .anim-bicycle_crunch .part-head { animation: kBikeHead 0.9s ease-in-out infinite; }
+    .anim-bicycle_crunch .part-leg-l { animation: kBikeL 0.9s ease-in-out infinite; }
+    .anim-bicycle_crunch .part-leg-r { animation: kBikeR 0.9s ease-in-out infinite; }
+    @keyframes kBikeHead { 0%, 100% { transform: rotate(-25deg); } 50% { transform: rotate(8deg); } }
+    @keyframes kBikeL { 0%, 100% { transform: rotate(-55deg); } 50% { transform: rotate(15deg); } }
+    @keyframes kBikeR { 0%, 100% { transform: rotate(15deg); } 50% { transform: rotate(-55deg); } }
+
+    /* Glute Bridge */
+    .anim-glute_bridge .rig-root { animation: kBridge 1.5s ease-in-out infinite; }
+    .anim-glute_bridge .part-leg-l { transform: rotate(-40deg); }
+    .anim-glute_bridge .part-leg-r { transform: rotate(-35deg); }
+    @keyframes kBridge {
+      0%, 100% { transform: translate(0px, 26px) rotate(86deg) scale(0.94); }
+      50% { transform: translate(0px, 6px) rotate(72deg) scale(0.94); }
+    }
+
+    /* High Knees */
+    .anim-high_knees .rig-root { animation: kRunBody 0.5s ease-in-out infinite; }
+    .anim-high_knees .part-leg-l { animation: kRunLegL 0.5s ease-in-out infinite; }
+    .anim-high_knees .part-leg-r { animation: kRunLegR 0.5s ease-in-out infinite; }
+    .anim-high_knees .part-arm-l { animation: kRunArmL 0.5s ease-in-out infinite; }
+    .anim-high_knees .part-arm-r { animation: kRunArmR 0.5s ease-in-out infinite; }
+    @keyframes kRunBody { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes kRunLegL { 0%, 100% { transform: rotate(52deg) translateY(-10px); } 50% { transform: rotate(-18deg); } }
+    @keyframes kRunLegR { 0%, 100% { transform: rotate(-18deg); } 50% { transform: rotate(-52deg) translateY(-10px); } }
+    @keyframes kRunArmL { 0%, 100% { transform: rotate(-40deg); } 50% { transform: rotate(50deg); } }
+    @keyframes kRunArmR { 0%, 100% { transform: rotate(40deg); } 50% { transform: rotate(-50deg); } }
+
+    /* Burpee */
+    .anim-burpee .rig-root { animation: kBurpee 2.2s ease-in-out infinite; }
+    .anim-burpee .part-arm-l { animation: kBurpeeArmL 2.2s ease-in-out infinite; }
+    .anim-burpee .part-arm-r { animation: kBurpeeArmR 2.2s ease-in-out infinite; }
+    @keyframes kBurpee {
+      0% { transform: translateY(0) rotate(0deg); }
+      25% { transform: translateY(22px) scaleY(0.8); }
+      55% { transform: translateY(22px) rotate(-82deg) scale(0.9); }
+      80% { transform: translateY(-20px) rotate(0deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+    @keyframes kBurpeeArmL { 0%, 100% { transform: rotate(0deg); } 80% { transform: rotate(150deg); } }
+    @keyframes kBurpeeArmR { 0%, 100% { transform: rotate(0deg); } 80% { transform: rotate(-150deg); } }
+
+    /* Side Plank */
+    .anim-side_plank .rig-root { animation: kSidePlank 2s ease-in-out infinite; }
+    .anim-side_plank .part-arm-l { transform: rotate(95deg); }
+    .anim-side_plank .part-arm-r { transform: rotate(-150deg); }
+    @keyframes kSidePlank {
+      0%, 100% { transform: translate(0, 12px) rotate(-52deg); }
+      50% { transform: translate(0, 6px) rotate(-48deg); }
+    }
+
+    /* Stretch */
+    .anim-stretch .rig-root { animation: kStretch 2.8s ease-in-out infinite; }
+    .anim-stretch .part-arm-l { animation: kStretchArmL 2.8s ease-in-out infinite; }
+    .anim-stretch .part-arm-r { animation: kStretchArmR 2.8s ease-in-out infinite; }
+    @keyframes kStretch { 0%, 100% { transform: rotate(-12deg); } 50% { transform: rotate(12deg); } }
+    @keyframes kStretchArmL { 0%, 100% { transform: rotate(140deg); } 50% { transform: rotate(110deg); } }
+    @keyframes kStretchArmR { 0%, 100% { transform: rotate(-110deg); } 50% { transform: rotate(-140deg); } }
+
+    /* Massage Zoomed Face & Neck Animations */
+    .anim-massage_neck .rig-root,
+    .anim-massage_jaw .rig-root,
+    .anim-massage_cheek .rig-root,
+    .anim-massage_shoulder .rig-root,
+    .anim-massage_tap .rig-root {
+      transform: translateY(22px) scale(1.38);
+    }
+    .anim-massage_neck .part-head { animation: kMsgNeck 2.4s ease-in-out infinite; }
+    @keyframes kMsgNeck { 0%, 100% { transform: rotate(-10deg) translateY(-2px); } 50% { transform: rotate(10deg) translateY(-4px); } }
+
+    .anim-massage_jaw .part-head { animation: kMsgJaw 2.2s ease-in-out infinite; }
+    @keyframes kMsgJaw { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-7px) scale(1.03); } }
+
+    .anim-massage_cheek .part-arm-l { animation: kMsgHandL 1.8s ease-in-out infinite; }
+    .anim-massage_cheek .part-arm-r { animation: kMsgHandR 1.8s ease-in-out infinite; }
+    @keyframes kMsgHandL { 0%, 100% { transform: rotate(95deg); } 50% { transform: rotate(128deg); } }
+    @keyframes kMsgHandR { 0%, 100% { transform: rotate(-95deg); } 50% { transform: rotate(-128deg); } }
+
+    .anim-massage_shoulder .part-arm-l { animation: kMsgShL 2s linear infinite; }
+    .anim-massage_shoulder .part-arm-r { animation: kMsgShR 2s linear infinite; }
+    @keyframes kMsgShL { 0% { transform: rotate(0deg); } 50% { transform: rotate(35deg) translateY(-6px); } 100% { transform: rotate(0deg); } }
+    @keyframes kMsgShR { 0% { transform: rotate(0deg); } 50% { transform: rotate(-35deg) translateY(-6px); } 100% { transform: rotate(0deg); } }
+
+    .anim-massage_tap .part-head { animation: kMsgTap 0.9s ease-in-out infinite; }
+    @keyframes kMsgTap { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.04); } }
+
+    /* Golden Massage Flow Arrows */
+    .massage-arrow {
+      stroke: #d4af37;
+      stroke-width: 3.5;
+      fill: none;
+      stroke-linecap: round;
+      stroke-dasharray: 8 6;
+      animation: arrowFlow 1.2s linear infinite;
+      filter: drop-shadow(0 0 4px rgba(212, 175, 55, 0.75));
+    }
+    @keyframes arrowFlow {
+      to { stroke-dashoffset: -28; }
+    }
+
+    /* Core glow for plank/side plank */
+    .core-glow {
+      animation: pulseCore 1.5s ease-in-out infinite;
+    }
+    @keyframes pulseCore {
+      0%, 100% { opacity: 0.35; transform: scale(0.95); }
+      50% { opacity: 0.9; transform: scale(1.1); }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-wine-950">
+  <!-- Luxury Fluid Marble Background -->
+  <div class="velvet-bg"></div>
+  <div id="sparkle-layer" class="sparkle-layer"></div>
+
+  <!-- Toast Notification -->
+  <div id="toast-container" class="fixed top-4 right-4 z-[100] flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- =========================================================
+       MAIN APP SHELL (LUXURY WINE & GOLD)
+       ========================================================= -->
+  <div id="main-shell" class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 glass-card border-r border-gold-500/25 z-30 p-5 justify-between">
+      <div>
+        <div class="flex items-center gap-3 mb-8">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-gold-400 via-gold-500 to-wine-700 flex items-center justify-center shadow-lg">
+            <span class="font-serif font-bold text-wine-950 text-xl">V</span>
+          </div>
+          <div>
+            <h1 class="font-serif font-bold text-xl gold-gradient-text leading-tight">Velvet Burn 30</h1>
+            <p class="text-[11px] text-mauve/90 tracking-wider uppercase">Siết Cơ & Đốt Mỡ</p>
+          </div>
+        </div>
+
+        <nav class="space-y-2" id="desktop-nav">
+          <button onclick="switchTab('home')" data-tab="home" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all">
+            <span class="text-lg">✨</span> Tổng quan & Mục tiêu
+          </button>
+          <button onclick="switchTab('workout')" data-tab="workout" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all">
+            <span class="text-lg">🔥</span> 30 Ngày Tập
+          </button>
+          <button onclick="switchTab('massage')" data-tab="massage" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all">
+            <span class="text-lg">💆‍♀️</span> Massage Mặt & Cổ
+          </button>
+          <button onclick="switchTab('meals')" data-tab="meals" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all">
+            <span class="text-lg">🥗</span> Thực Đơn & Ăn Vặt
+          </button>
+          <button onclick="switchTab('ai')" data-tab="ai" class="nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all">
+            <span class="text-lg">🤖</span> Hỏi AI Fit & Beauty
+          </button>
+        </nav>
+      </div>
+
+      <!-- Coach Preview Shortcut -->
+      <div class="glass-card-soft rounded-2xl p-4">
+        <div class="flex items-center justify-between mb-2">
+          <span class="text-xs text-gold-300 font-semibold">Coach Hôm Nay</span>
+          <button onclick="openModelGallery()" class="text-[11px] text-mauve hover:text-gold-300 underline">Xem 7 Model</button>
+        </div>
+        <div id="sidebar-coach-mini" class="flex items-center gap-3 cursor-pointer" onclick="openModelGallery()"></div>
+      </div>
+    </aside>
+
+    <!-- Mobile Top Header -->
+    <header class="lg:hidden sticky top-0 z-30 glass-card border-b border-gold-500/20 px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2.5">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-gold-400 via-gold-500 to-wine-700 flex items-center justify-center shadow">
+          <span class="font-serif font-bold text-wine-950 text-lg">V</span>
+        </div>
+        <div>
+          <h1 class="font-serif font-bold text-lg gold-gradient-text leading-none">Velvet Burn 30</h1>
+          <p class="text-[10px] text-mauve tracking-wider uppercase mt-0.5">Siết Cơ • Đốt Mỡ • Thon Mặt</p>
+        </div>
+      </div>
+      <button onclick="openModelGallery()" class="btn-wine px-3 py-1.5 rounded-xl text-xs font-semibold flex items-center gap-1.5">
+        <span>🎭</span> 7 Model
+      </button>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-1 lg:ml-64 pb-24 lg:pb-10 px-4 sm:px-6 lg:px-8 pt-5 max-w-5xl w-full mx-auto">
+      <!-- TAB 1: HOME & MINI-GOALS -->
+      <section id="tab-home" class="tab-section space-y-6"></section>
+
+      <!-- TAB 2: 30-DAY WORKOUT -->
+      <section id="tab-workout" class="tab-section hidden space-y-6"></section>
+
+      <!-- TAB 3: MASSAGE -->
+      <section id="tab-massage" class="tab-section hidden space-y-6"></section>
+
+      <!-- TAB 4: MEALS & SNACKS -->
+      <section id="tab-meals" class="tab-section hidden space-y-6"></section>
+
+      <!-- TAB 5: AI CHAT -->
+      <section id="tab-ai" class="tab-section hidden space-y-4"></section>
+    </main>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="lg:hidden fixed bottom-0 inset-x-0 z-30 glass-card border-t border-gold-500/25 px-2 py-2 flex justify-around items-center" id="mobile-nav">
+      <button onclick="switchTab('home')" data-tab="home" class="nav-btn-mob flex flex-col items-center gap-0.5 px-2.5 py-1.5 rounded-xl text-[11px] font-medium">
+        <span class="text-lg">✨</span><span>Tổng quan</span>
+      </button>
+      <button onclick="switchTab('workout')" data-tab="workout" class="nav-btn-mob flex flex-col items-center gap-0.5 px-2.5 py-1.5 rounded-xl text-[11px] font-medium">
+        <span class="text-lg">🔥</span><span>30 Ngày</span>
+      </button>
+      <button onclick="switchTab('massage')" data-tab="massage" class="nav-btn-mob flex flex-col items-center gap-0.5 px-2.5 py-1.5 rounded-xl text-[11px] font-medium">
+        <span class="text-lg">💆‍♀️</span><span>Massage</span>
+      </button>
+      <button onclick="switchTab('meals')" data-tab="meals" class="nav-btn-mob flex flex-col items-center gap-0.5 px-2.5 py-1.5 rounded-xl text-[11px] font-medium">
+        <span class="text-lg">🥗</span><span>Thực đơn</span>
+      </button>
+      <button onclick="switchTab('ai')" data-tab="ai" class="nav-btn-mob flex flex-col items-center gap-0.5 px-2.5 py-1.5 rounded-xl text-[11px] font-medium">
+        <span class="text-lg">🤖</span><span>Hỏi AI</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- =========================================================
+       ACTIVE PLAYER SCREEN (BASIC / MINIMAL DISTRACTION-FREE MODE)
+       ========================================================= -->
+  <div id="player-screen" class="hidden fixed inset-0 z-50 overflow-y-auto transition-colors duration-200 bg-[#FAF9F6] text-[#1A1A1A]">
+    <div class="max-w-2xl mx-auto min-h-screen flex flex-col px-4 py-4 sm:py-6">
+      <!-- Top Bar -->
+      <div class="flex items-center justify-between gap-2 pb-3 border-b border-black/10" id="player-topbar">
+        <button onclick="closePlayer()" class="px-3 py-2 rounded-xl bg-black/5 hover:bg-black/10 text-sm font-semibold flex items-center gap-1.5">
+          ← Thoát
+        </button>
+        <div class="text-center flex-1">
+          <p id="player-session-title" class="text-xs font-bold uppercase tracking-wider text-[#5e1128]"></p>
+          <p id="player-step-counter" class="text-xs opacity-70"></p>
+        </div>
+        <div class="flex items-center gap-1.5">
+          <button onclick="togglePlayerSound()" id="btn-player-sound" class="p-2 rounded-xl bg-black/5 hover:bg-black/10 text-base" title="Bật/Tắt âm thanh">🔊</button>
+          <button onclick="togglePlayerTheme()" id="btn-player-theme" class="p-2 rounded-xl bg-black/5 hover:bg-black/10 text-base" title="Đổi nền Sáng/Tối cơ bản">🌙</button>
+        </div>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="w-full h-2 bg-black/10 rounded-full overflow-hidden mt-3">
+        <div id="player-progress-bar" class="h-full bg-gradient-to-r from-[#5e1128] to-[#d4af37] transition-all duration-300" style="width: 0%"></div>
+      </div>
+
+      <!-- Active Exercise / Rest Content -->
+      <div id="player-body" class="flex-1 flex flex-col justify-between py-4 gap-4">
+        <!-- Phase Badge & Title -->
+        <div class="text-center">
+          <span id="player-phase-badge" class="inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#5e1128] text-[#f5d78e] mb-2">
+            ĐANG TẬP
+          </span>
+          <h2 id="player-move-name" class="text-2xl sm:text-3xl font-extrabold leading-tight"></h2>
+          <p id="player-move-sub" class="text-xs sm:text-sm opacity-65 mt-0.5"></p>
+        </div>
+
+        <!-- Centered Animated Coach Box -->
+        <div id="player-coach-box" class="relative mx-auto w-full max-w-sm rounded-3xl border-2 border-black/10 bg-white shadow-sm p-4 flex flex-col items-center justify-center min-h-[220px]">
+          <div id="player-coach-svg" class="w-48 h-48 flex items-center justify-center"></div>
+          <div class="w-full flex items-center justify-between mt-2 pt-2 border-t border-black/5 text-xs">
+            <span id="player-coach-label" class="font-semibold opacity-75"></span>
+            <button onclick="cyclePlayerCoach()" class="px-2.5 py-1 rounded-lg bg-[#5e1128]/10 text-[#5e1128] font-semibold hover:bg-[#5e1128]/20">
+              🎲 Đổi Coach
+            </button>
+          </div>
+        </div>
+
+        <!-- Huge Countdown Timer -->
+        <div class="text-center">
+          <div id="player-timer" class="text-6xl sm:text-7xl font-black tabular-nums tracking-tight leading-none">00:45</div>
+        </div>
+
+        <!-- Controls -->
+        <div class="flex items-center justify-center gap-3">
+          <button onclick="playerPrev()" class="p-3.5 rounded-2xl bg-black/5 hover:bg-black/10 font-bold text-lg" title="Bài trước">⏮</button>
+          <button onclick="togglePlayPause()" id="btn-play-pause" class="px-8 py-4 rounded-2xl bg-[#5e1128] text-[#f5d78e] font-bold text-lg shadow-md hover:opacity-95 min-w-[150px]">
+            ⏸ Tạm dừng
+          </button>
+          <button onclick="addTenSeconds()" class="px-3.5 py-3.5 rounded-2xl bg-black/5 hover:bg-black/10 font-bold text-sm" title="Thêm 10 giây">+10s</button>
+          <button onclick="playerNext()" class="p-3.5 rounded-2xl bg-black/5 hover:bg-black/10 font-bold text-lg" title="Bài tiếp theo">⏭</button>
+        </div>
+
+        <!-- Concise Instructions & Form Warning -->
+        <div id="player-info-card" class="rounded-2xl border border-black/10 bg-white p-4 space-y-3 text-sm">
+          <div>
+            <h3 class="font-bold text-xs uppercase tracking-wider opacity-60 mb-1.5">Cách thực hiện</h3>
+            <ol id="player-steps" class="list-decimal list-inside space-y-1 leading-relaxed"></ol>
+          </div>
+          <div class="rounded-xl bg-amber-50 border border-amber-300/70 p-3 text-amber-950">
+            <span class="font-bold text-xs uppercase tracking-wider block mb-0.5">⚠️ Lưu ý chuẩn form</span>
+            <p id="player-tips" class="text-xs sm:text-sm leading-relaxed"></p>
+          </div>
+          <a id="player-yt-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-red-600 hover:bg-red-700 text-white font-semibold text-xs sm:text-sm flex items-center justify-center gap-2 transition">
+            ▶ Xem video mẫu trên YouTube
+          </a>
+        </div>
+      </div>
+
+      <!-- Completion Screen inside Player -->
+      <div id="player-complete" class="hidden flex-1 flex flex-col items-center justify-center text-center py-8 gap-5">
+        <div id="complete-coach-svg" class="w-44 h-44"></div>
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold uppercase mb-2">Xuất sắc!</span>
+          <h2 id="complete-title" class="text-3xl font-extrabold">Hoàn thành buổi tập!</h2>
+          <p id="complete-desc" class="text-sm opacity-75 mt-2 max-w-md mx-auto"></p>
+        </div>
+        <button onclick="closePlayer()" class="px-8 py-4 rounded-2xl bg-[#5e1128] text-[#f5d78e] font-bold text-base shadow-lg">
+          ✨ Quay về trang chính
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       7-MODEL GALLERY & SOUND TEST MODAL
+       ========================================================= -->
+  <div id="model-modal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card rounded-3xl max-w-3xl w-full max-h-[88vh] flex flex-col overflow-hidden">
+      <div class="p-5 border-b border-gold-500/20 flex items-center justify-between">
+        <div>
+          <h2 class="font-serif text-xl font-bold gold-gradient-text">7 Coach Hoạt Hình & Âm Thanh</h2>
+          <p class="text-xs text-mauve mt-0.5">Bấm nghe âm thanh đặc trưng hoặc chọn làm Coach hôm nay</p>
+        </div>
+        <button onclick="closeModelGallery()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center text-lg">✕</button>
+      </div>
+      <div id="model-modal-grid" class="p-5 overflow-y-auto grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       DAY PREVIEW MODAL (30-DAY PLAN)
+       ========================================================= -->
+  <div id="day-modal" class="hidden fixed inset-0 z-40 bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="glass-card rounded-3xl max-w-2xl w-full max-h-[88vh] flex flex-col overflow-hidden">
+      <div class="p-5 border-b border-gold-500/20 flex items-center justify-between gap-3">
+        <div>
+          <span id="day-modal-badge" class="text-[11px] font-bold uppercase tracking-wider text-gold-300"></span>
+          <h2 id="day-modal-title" class="font-serif text-xl font-bold text-white mt-0.5"></h2>
+        </div>
+        <button onclick="closeDayModal()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 flex items-center justify-center text-lg">✕</button>
+      </div>
+      <div id="day-modal-body" class="p-5 overflow-y-auto space-y-3"></div>
+      <div class="p-4 border-t border-gold-500/20 flex items-center justify-between gap-3 bg-wine-950/60">
+        <button onclick="randomizeDayModalCoach()" class="btn-wine px-4 py-2.5 rounded-xl text-xs font-semibold">🎲 Đổi Coach</button>
+        <button id="day-modal-start-btn" class="btn-gold px-6 py-2.5 rounded-xl text-sm flex-1 sm:flex-none">🔥 Bắt đầu tập ngay</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: DATA, AUDIO ENGINE, SVG RIGS, STATE & AI
+       ========================================================= -->
+  <script>
+    /* ---------------------------------------------------------
+       1. SPARKLE BACKGROUND GENERATOR
+       --------------------------------------------------------- */
+    (function initSparkles() {
+      const layer = document.getElementById('sparkle-layer');
+      for (let i = 0; i < 28; i++) {
+        const dot = document.createElement('div');
+        dot.className = 'sparkle-dot';
+        const size = (Math.random() * 5 + 2).toFixed(1);
+        dot.style.width = `${size}px`;
+        dot.style.height = `${size}px`;
+        dot.style.left = `${(Math.random() * 100).toFixed(1)}%`;
+        dot.style.top = `${(Math.random() * 100).toFixed(1)}%`;
+        dot.style.setProperty('--dur', `${(Math.random() * 7 + 6).toFixed(1)}s`);
+        dot.style.setProperty('--delay', `${(Math.random() * 6).toFixed(1)}s`);
+        layer.appendChild(dot);
+      }
+    })();
+
+    /* ---------------------------------------------------------
+       2. WEB AUDIO ENGINE (7 SIGNATURE MODEL SFX + BEEPS)
+       --------------------------------------------------------- */
+    let audioCtx = null;
+    function getAudioCtx() {
+      if (!audioCtx) {
+        const Ctx = window.AudioContext || window.webkitAudioContext;
+        if (Ctx) audioCtx = new Ctx();
+      }
+      if (audioCtx && audioCtx.state === 'suspended') {
+        audioCtx.resume();
+      }
+      return audioCtx;
+    }
+
+    function playCountdownBeep(isFinal = false) {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = isFinal ? 'triangle' : 'sine';
+      osc.frequency.setValueAtTime(isFinal ? 880 : 520, now);
+      gain.gain.setValueAtTime(0.16, now);
+      gain.gain.exponentialRampToValueAtTime(0.001, now + (isFinal ? 0.28 : 0.14));
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now);
+      osc.stop(now + (isFinal ? 0.3 : 0.16));
+    }
+
+    function playCelebrationChime() {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const notes = [523.25, 659.25, 783.99, 1046.5];
+      notes.forEach((freq, i) => {
+        const now = ctx.currentTime + i * 0.1;
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'triangle';
+        osc.frequency.setValueAtTime(freq, now);
+        gain.gain.setValueAtTime(0.18, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.35);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.36);
+      });
+    }
+
+    function playModelSfx(modelId) {
+      const ctx = getAudioCtx();
+      if (!ctx) return;
+      const now = ctx.currentTime;
+
+      if (modelId === 'pingu') {
+        // Double-honk "Noot-Noot!"
+        [0, 0.22].forEach((offset) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(340, now + offset);
+          osc.frequency.exponentialRampToValueAtTime(580, now + offset + 0.06);
+          osc.frequency.exponentialRampToValueAtTime(390, now + offset + 0.16);
+          const filter = ctx.createBiquadFilter();
+          filter.type = 'bandpass';
+          filter.frequency.value = 1100;
+          gain.gain.setValueAtTime(0.22, now + offset);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.18);
+          osc.connect(filter);
+          filter.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + offset);
+          osc.stop(now + offset + 0.19);
+        });
+      } else if (modelId === 'frogs') {
+        // Bubbly "Ộp-ộp!"
+        [0, 0.18].forEach((offset, idx) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(idx === 0 ? 220 : 280, now + offset);
+          osc.frequency.exponentialRampToValueAtTime(idx === 0 ? 540 : 660, now + offset + 0.12);
+          gain.gain.setValueAtTime(0.24, now + offset);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.14);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + offset);
+          osc.stop(now + offset + 0.15);
+        });
+      } else if (modelId === 'muoikho') {
+        // Gameshow chime "Ting ting - Tèn ten!"
+        const seq = [
+          { f: 659, t: 0, d: 0.12 },
+          { f: 784, t: 0.12, d: 0.12 },
+          { f: 587, t: 0.28, d: 0.14 },
+          { f: 880, t: 0.42, d: 0.28 },
+        ];
+        seq.forEach((n) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(n.f, now + n.t);
+          gain.gain.setValueAtTime(0.2, now + n.t);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + n.t + n.d);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + n.t);
+          osc.stop(now + n.t + n.d + 0.02);
+        });
+      } else if (modelId === 'potato') {
+        // Fire whoosh + punchy power chord
+        const bufferSize = ctx.sampleRate * 0.25;
+        const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+        const data = buffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) data[i] = Math.random() * 2 - 1;
+        const noise = ctx.createBufferSource();
+        noise.buffer = buffer;
+        const filter = ctx.createBiquadFilter();
+        filter.type = 'bandpass';
+        filter.frequency.setValueAtTime(400, now);
+        filter.frequency.exponentialRampToValueAtTime(1400, now + 0.22);
+        const nGain = ctx.createGain();
+        nGain.gain.setValueAtTime(0.22, now);
+        nGain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+        noise.connect(filter);
+        filter.connect(nGain);
+        nGain.connect(ctx.destination);
+        noise.start(now);
+
+        [220, 330, 440].forEach((f) => {
+          const osc = ctx.createOscillator();
+          const g = ctx.createGain();
+          osc.type = 'sawtooth';
+          osc.frequency.setValueAtTime(f, now + 0.12);
+          g.gain.setValueAtTime(0.08, now + 0.12);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.36);
+          osc.connect(g);
+          g.connect(ctx.destination);
+          osc.start(now + 0.12);
+          osc.stop(now + 0.38);
+        });
+      } else if (modelId === 'rabbit') {
+        // Deadpan cartoon "Boing!" + magic sparkle
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(190, now);
+        osc.frequency.exponentialRampToValueAtTime(520, now + 0.16);
+        osc.frequency.exponentialRampToValueAtTime(280, now + 0.3);
+        gain.gain.setValueAtTime(0.22, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.34);
+
+        [1174, 1568].forEach((f, idx) => {
+          const o = ctx.createOscillator();
+          const g = ctx.createGain();
+          o.type = 'sine';
+          o.frequency.setValueAtTime(f, now + 0.22 + idx * 0.08);
+          g.gain.setValueAtTime(0.11, now + 0.22 + idx * 0.08);
+          g.gain.exponentialRampToValueAtTime(0.001, now + 0.4 + idx * 0.08);
+          o.connect(g);
+          g.connect(ctx.destination);
+          o.start(now + 0.22 + idx * 0.08);
+          o.stop(now + 0.42 + idx * 0.08);
+        });
+      } else if (modelId === 'scallion') {
+        // Double blade-slash "Xoẹt-xoẹt!"
+        [0, 0.18].forEach((offset) => {
+          const bufferSize = ctx.sampleRate * 0.15;
+          const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+          const data = buffer.getChannelData(0);
+          for (let i = 0; i < bufferSize; i++) data[i] = Math.random() * 2 - 1;
+          const noise = ctx.createBufferSource();
+          noise.buffer = buffer;
+          const hp = ctx.createBiquadFilter();
+          hp.type = 'highpass';
+          hp.frequency.setValueAtTime(2800, now + offset);
+          hp.frequency.exponentialRampToValueAtTime(900, now + offset + 0.14);
+          const g = ctx.createGain();
+          g.gain.setValueAtTime(0.25, now + offset);
+          g.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.14);
+          noise.connect(hp);
+          hp.connect(g);
+          g.connect(ctx.destination);
+          noise.start(now + offset);
+        });
+      } else if (modelId === 'greenblob') {
+        // Grumpy "Hừm-hừm" bass wobble
+        [0, 0.22].forEach((offset) => {
+          const osc = ctx.createOscillator();
+          const gain = ctx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(145, now + offset);
+          osc.frequency.linearRampToValueAtTime(105, now + offset + 0.16);
+          gain.gain.setValueAtTime(0.28, now + offset);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + offset + 0.18);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now + offset);
+          osc.stop(now + offset + 0.19);
+        });
+      }
+    }
+
+    /* ---------------------------------------------------------
+       3. THE 7 ANIMATED COACH MODELS (CUSTOM SVG RIGS)
+       --------------------------------------------------------- */
+    const COACH_MODELS = [
+      {
+        id: 'pingu',
+        name: 'Pingu Chim Cánh Cụt',
+        tagline: 'Noot-Noot! Tập nghiêm túc không là kêu ầm lên đó!',
+        sfxLabel: 'Noot-Noot!',
+        color: '#ef4444',
+      },
+      {
+        id: 'frogs',
+        name: 'Ếch Đôi 3D "owo"',
+        tagline: 'Ộp-ộp! Mặc hoodie owo nhảy đốt mỡ siêu vui!',
+        sfxLabel: 'Ộp-ộp!',
+        color: '#84cc16',
+      },
+      {
+        id: 'muoikho',
+        name: 'Chú Mười Khó',
+        tagline: 'Tèn ten! Siết cơ đi con, đẹp như đi thảm đỏ!',
+        sfxLabel: 'Ting-Tèn Ten!',
+        color: '#2563eb',
+      },
+      {
+        id: 'potato',
+        name: 'Khoai Tây Bốc Lửa',
+        tagline: 'ĐỐT CHÁY MỠ THỪA! Giận dữ tăng gấp đôi calo đốt!',
+        sfxLabel: 'Phừng + Power!',
+        color: '#f97316',
+      },
+      {
+        id: 'rabbit',
+        name: 'Thỏ Hồng Vô Tri',
+        tagline: 'Mặt bất biến giữa dòng đời vạn biến, cơ vẫn siết.',
+        sfxLabel: 'Boing + Tinh!',
+        color: '#f472b6',
+      },
+      {
+        id: 'scallion',
+        name: 'Hành Lá Song Đao',
+        tagline: 'Xoẹt-xoẹt! Chém bay mỡ bụng, không nương tay!',
+        sfxLabel: 'Xoẹt-Xoẹt!',
+        color: '#22c55e',
+      },
+      {
+        id: 'greenblob',
+        name: 'Bé Xanh Nõn Khó Ở',
+        tagline: 'Hừm! Nhìn cái gì, lo siết bụng tập tiếp đi!',
+        sfxLabel: 'Hừm-Hừm!',
+        color: '#a3e635',
+      },
+    ];
+
+    function getMassageOverlay(animType) {
+      if (animType === 'massage_neck') {
+        return `
+          <path class="massage-arrow" d="M 75 95 L 75 130" />
+          <path class="massage-arrow" d="M 125 95 L 125 130" />
+        `;
+      }
+      if (animType === 'massage_jaw') {
+        return `
+          <path class="massage-arrow" d="M 100 105 Q 78 100 68 80" />
+          <path class="massage-arrow" d="M 100 105 Q 122 100 132 80" />
+        `;
+      }
+      if (animType === 'massage_cheek') {
+        return `
+          <path class="massage-arrow" d="M 82 88 Q 70 76 64 62" />
+          <path class="massage-arrow" d="M 118 88 Q 130 76 136 62" />
+        `;
+      }
+      if (animType === 'massage_shoulder') {
+        return `
+          <path class="massage-arrow" d="M 55 112 A 16 16 0 1 1 70 124" />
+          <path class="massage-arrow" d="M 145 112 A 16 16 0 1 0 130 124" />
+        `;
+      }
+      if (animType === 'massage_tap') {
+        return `
+          <circle cx="78" cy="82" r="8" class="massage-arrow" />
+          <circle cx="122" cy="82" r="8" class="massage-arrow" />
+        `;
+      }
+      return '';
+    }
+
+    function renderCoachSVG(modelId, animType = 'idle', variant = 0) {
+      let bodyMarkup = '';
+      const isCore = animType === 'plank' || animType === 'side_plank';
+
+      if (modelId === 'pingu') {
+        bodyMarkup = `
+          <g class="part-leg-l">
+            <ellipse cx="83" cy="166" rx="15" ry="7" fill="#f97316" />
+          </g>
+          <g class="part-leg-r">
+            <ellipse cx="117" cy="166" rx="15" ry="7" fill="#f97316" />
+          </g>
+          <g class="part-arm-l">
+            <path d="M 70 98 Q 44 116 54 138 Q 66 132 74 112 Z" fill="#18181b" />
+          </g>
+          <g class="part-arm-r">
+            <path d="M 130 98 Q 156 116 146 138 Q 134 132 126 112 Z" fill="#18181b" />
+          </g>
+          <g class="part-body">
+            <ellipse cx="100" cy="126" rx="34" ry="40" fill="#18181b" />
+            <ellipse cx="100" cy="130" rx="22" ry="31" fill="#f8fafc" />
+            <ellipse cx="86" cy="108" rx="6" ry="14" fill="#ffffff" opacity="0.12" />
+          </g>
+          <g class="part-head">
+            <circle cx="100" cy="74" r="26" fill="#18181b" />
+            <circle cx="90" cy="68" r="5" fill="#ffffff" />
+            <circle cx="110" cy="68" r="5" fill="#ffffff" />
+            <circle cx="91" cy="68" r="2.6" fill="#09090b" />
+            <circle cx="109" cy="68" r="2.6" fill="#09090b" />
+            <ellipse cx="100" cy="80" rx="10" ry="6.5" fill="#ef4444" />
+            <ellipse cx="100" cy="78" rx="5" ry="2" fill="#fca5a5" opacity="0.6" />
+          </g>
+        `;
+      } else if (modelId === 'frogs') {
+        const isYellow = variant % 2 === 0;
+        bodyMarkup = `
+          <g class="part-leg-l">
+            <rect x="78" y="142" width="16" height="24" rx="6" fill="#3f3f46" />
+            <rect x="75" y="156" width="20" height="12" rx="5" fill="#52525b" />
+          </g>
+          <g class="part-leg-r">
+            <rect x="106" y="142" width="16" height="24" rx="6" fill="#3f3f46" />
+            <rect x="105" y="156" width="20" height="12" rx="5" fill="#52525b" />
+          </g>
+          <g class="part-arm-l">
+            <rect x="48" y="100" width="26" height="14" rx="7" fill="${isYellow ? '#facc15' : '#4ade80'}" />
+            <circle cx="48" cy="107" r="7" fill="#bef264" />
+          </g>
+          <g class="part-arm-r">
+            <rect x="126" y="100" width="26" height="14" rx="7" fill="${isYellow ? '#facc15' : '#4ade80'}" />
+            <circle cx="152" cy="107" r="7" fill="#bef264" />
+          </g>
+          <g class="part-body">
+            <rect x="70" y="96" width="60" height="52" rx="20" fill="${isYellow ? '#facc15' : '#4ade80'}" />
+            <rect x="82" y="110" width="36" height="18" rx="5" fill="${isYellow ? '#f97316' : '#15803d'}" opacity="0.85" />
+            <text x="100" y="123" text-anchor="middle" font-size="11" font-weight="800" fill="#fff">${isYellow ? 'owo' : 'Y'}</text>
+          </g>
+          <g class="part-head">
+            <circle cx="78" cy="56" r="11" fill="#a3e635" />
+            <circle cx="122" cy="56" r="11" fill="#a3e635" />
+            <ellipse cx="100" cy="74" rx="31" ry="25" fill="#a3e635" />
+            <path d="M 74 56 Q 78 51 82 56" stroke="#1a2e05" stroke-width="2.8" fill="none" stroke-linecap="round" />
+            <path d="M 118 56 Q 122 51 126 56" stroke="#1a2e05" stroke-width="2.8" fill="none" stroke-linecap="round" />
+            <path d="M 90 74 Q 95 79 100 74 Q 105 79 110 74" stroke="#1a2e05" stroke-width="2.8" fill="none" stroke-linecap="round" />
+            <ellipse cx="78" cy="76" rx="5" ry="3" fill="#fb7185" opacity="0.55" />
+            <ellipse cx="122" cy="76" rx="5" ry="3" fill="#fb7185" opacity="0.55" />
+          </g>
+        `;
+      } else if (modelId === 'muoikho') {
+        const isVest = variant % 2 === 0;
+        bodyMarkup = `
+          <g class="part-leg-l">
+            <rect x="82" y="138" width="14" height="28" rx="5" fill="${isVest ? '#1d4ed8' : '#18181b'}" />
+            <ellipse cx="87" cy="168" rx="10" ry="5" fill="#111827" />
+          </g>
+          <g class="part-leg-r">
+            <rect x="104" y="138" width="14" height="28" rx="5" fill="${isVest ? '#1d4ed8' : '#18181b'}" />
+            <ellipse cx="113" cy="168" rx="10" ry="5" fill="#111827" />
+          </g>
+          <g class="part-arm-l">
+            <rect x="52" y="96" width="22" height="13" rx="6" fill="${isVest ? '#1d4ed8' : '#ffffff'}" stroke="#1e293b" stroke-width="${isVest ? 0 : 1.5}" />
+            <circle cx="52" cy="102" r="6" fill="#fed7aa" />
+          </g>
+          <g class="part-arm-r">
+            <rect x="126" y="96" width="22" height="13" rx="6" fill="${isVest ? '#1d4ed8' : '#ffffff'}" stroke="#1e293b" stroke-width="${isVest ? 0 : 1.5}" />
+            <circle cx="148" cy="102" r="6" fill="#fed7aa" />
+          </g>
+          <g class="part-body">
+            <rect x="74" y="94" width="52" height="48" rx="12" fill="${isVest ? '#1e40af' : '#ffffff'}" stroke="#1e293b" stroke-width="${isVest ? 0 : 1.5}" />
+            ${isVest
+              ? `<polygon points="92,94 108,94 100,116" fill="#111827" />`
+              : `<line x1="80" y1="96" x2="122" y2="140" stroke="#18181b" stroke-width="5" />`
+            }
+          </g>
+          <g class="part-head">
+            <ellipse cx="100" cy="70" rx="23" ry="25" fill="#fed7aa" />
+            <path d="M 76 64 Q 82 38 112 44 Q 126 50 122 66 Q 112 52 94 54 Q 82 54 76 64 Z" fill="#18181b" />
+            <circle cx="91" cy="69" r="2.8" fill="#18181b" />
+            <circle cx="109" cy="69" r="2.8" fill="#18181b" />
+            <path d="M 92 80 Q 100 86 108 80" stroke="#9a3412" stroke-width="2.4" fill="none" stroke-linecap="round" />
+          </g>
+        `;
+      } else if (modelId === 'potato') {
+        bodyMarkup = `
+          <g class="part-leg-l">
+            <path d="M 84 146 L 78 166" stroke="#b45309" stroke-width="10" stroke-linecap="round" />
+          </g>
+          <g class="part-leg-r">
+            <path d="M 116 146 L 122 166" stroke="#b45309" stroke-width="10" stroke-linecap="round" />
+          </g>
+          <g class="part-arm-l">
+            <path d="M 66 112 Q 46 112 46 126" stroke="#d97706" stroke-width="10" fill="none" stroke-linecap="round" />
+          </g>
+          <g class="part-arm-r">
+            <path d="M 134 112 Q 154 112 154 126" stroke="#d97706" stroke-width="10" fill="none" stroke-linecap="round" />
+          </g>
+          <g class="part-head">
+            <g class="flame-fx">
+              <path d="M 80 62 Q 74 34 94 42 Q 100 16 114 38 Q 128 32 120 62 Z" fill="#f97316" />
+              <path d="M 88 60 Q 92 38 102 44 Q 106 28 112 48 Q 116 54 112 60 Z" fill="#facc15" />
+            </g>
+            <path d="M 66 96 C 64 64, 80 56, 102 58 C 126 60, 138 74, 135 110 C 132 146, 118 152, 98 150 C 72 148, 68 130, 66 96 Z" fill="#c27834" stroke="#92400e" stroke-width="2" />
+            <circle cx="88" cy="102" r="5" fill="#18181b" />
+            <circle cx="114" cy="102" r="5" fill="#18181b" />
+            <line x1="80" y1="90" x2="94" y2="95" stroke="#18181b" stroke-width="4" stroke-linecap="round" />
+            <line x1="122" y1="90" x2="108" y2="95" stroke="#18181b" stroke-width="4" stroke-linecap="round" />
+            <path d="M 88 122 Q 101 112 114 122" stroke="#18181b" stroke-width="4" fill="none" stroke-linecap="round" />
+          </g>
+        `;
+      } else if (modelId === 'rabbit') {
+        const outfit = variant % 3; // 0: flower pot, 1: fairy tutu, 2: bikini
+        bodyMarkup = `
+          <g class="part-leg-l">
+            <rect x="84" y="142" width="12" height="24" rx="6" fill="${outfit === 0 ? '#22c55e' : '#fbcfe8'}" stroke="#18181b" stroke-width="2.5" />
+          </g>
+          <g class="part-leg-r">
+            <rect x="104" y="142" width="12" height="24" rx="6" fill="${outfit === 0 ? '#22c55e' : '#fbcfe8'}" stroke="#18181b" stroke-width="2.5" />
+          </g>
+          <g class="part-arm-l">
+            <path d="M 74 106 Q 48 102 44 114" stroke="#18181b" stroke-width="11" stroke-linecap="round" fill="none" />
+            <path d="M 74 106 Q 48 102 44 114" stroke="${outfit === 0 ? '#22c55e' : '#fbcfe8'}" stroke-width="6.5" stroke-linecap="round" fill="none" />
+            ${outfit === 1 ? `<line x1="44" y1="114" x2="30" y2="92" stroke="#18181b" stroke-width="2" /><polygon points="30,84 33,91 40,91 34,95 36,102 30,98 24,102 26,95 20,91 27,91" fill="#facc15" stroke="#18181b" stroke-width="1.2" />` : ''}
+          </g>
+          <g class="part-arm-r">
+            <path d="M 126 106 Q 152 102 156 114" stroke="#18181b" stroke-width="11" stroke-linecap="round" fill="none" />
+            <path d="M 126 106 Q 152 102 156 114" stroke="${outfit === 0 ? '#22c55e' : '#fbcfe8'}" stroke-width="6.5" stroke-linecap="round" fill="none" />
+          </g>
+          <g class="part-body">
+            ${outfit === 1 ? `<ellipse cx="70" cy="96" rx="18" ry="10" fill="#f9a8d4" opacity="0.85" /><ellipse cx="130" cy="96" rx="18" ry="10" fill="#f9a8d4" opacity="0.85" />` : ''}
+            <ellipse cx="100" cy="122" rx="26" ry="28" fill="${outfit === 0 ? '#22c55e' : '#fbcfe8'}" stroke="#18181b" stroke-width="2.8" />
+            ${outfit === 1 ? `<path d="M 72 132 Q 100 148 128 132 L 122 114 L 78 114 Z" fill="#fb7185" stroke="#18181b" stroke-width="2" />` : ''}
+            ${outfit === 2 ? `<polygon points="84,112 96,112 90,102" fill="#ef4444" stroke="#18181b" stroke-width="1.8" /><polygon points="104,112 116,112 110,102" fill="#ef4444" stroke="#18181b" stroke-width="1.8" />` : ''}
+          </g>
+          <g class="part-head">
+            ${outfit === 0 ? `
+              <circle cx="100" cy="52" r="14" fill="#ef4444" stroke="#18181b" stroke-width="2.2" />
+              <circle cx="76" cy="70" r="14" fill="#ef4444" stroke="#18181b" stroke-width="2.2" />
+              <circle cx="124" cy="70" r="14" fill="#ef4444" stroke="#18181b" stroke-width="2.2" />
+              <circle cx="84" cy="92" r="13" fill="#ef4444" stroke="#18181b" stroke-width="2.2" />
+              <circle cx="116" cy="92" r="13" fill="#ef4444" stroke="#18181b" stroke-width="2.2" />
+            ` : ''}
+            <ellipse cx="92" cy="40" rx="6" ry="18" fill="#fbcfe8" stroke="#18181b" stroke-width="2.5" />
+            <ellipse cx="108" cy="40" rx="6" ry="18" fill="#fbcfe8" stroke="#18181b" stroke-width="2.5" />
+            <ellipse cx="100" cy="74" rx="22" ry="24" fill="#fbcfe8" stroke="#18181b" stroke-width="2.8" />
+            <circle cx="92" cy="68" r="2.2" fill="#18181b" />
+            <circle cx="108" cy="68" r="2.2" fill="#18181b" />
+            <path d="M 100 68 L 99 78 L 103 80" stroke="#18181b" stroke-width="2" fill="none" stroke-linecap="round" />
+            <line x1="95" y1="86" x2="105" y2="86" stroke="#18181b" stroke-width="2.4" stroke-linecap="round" />
+          </g>
+        `;
+      } else if (modelId === 'scallion') {
+        bodyMarkup = `
+          <g class="flame-fx">
+            <path d="M 56 146 Q 42 96 68 82 Q 62 42 98 54 Q 124 30 132 76 Q 158 92 142 146 Z" fill="#ef4444" opacity="0.85" />
+            <path d="M 66 144 Q 58 106 82 94 Q 98 58 122 92 Q 140 106 132 144 Z" fill="#facc15" opacity="0.8" />
+          </g>
+          <g class="part-leg-l">
+            <path d="M 84 144 L 78 168 L 70 168" stroke="#18181b" stroke-width="4" fill="none" stroke-linecap="round" />
+          </g>
+          <g class="part-leg-r">
+            <path d="M 116 144 L 122 168 L 130 168" stroke="#18181b" stroke-width="4" fill="none" stroke-linecap="round" />
+          </g>
+          <g class="part-arm-l">
+            <path d="M 74 114 L 52 126" stroke="#18181b" stroke-width="4" stroke-linecap="round" />
+            <polygon points="50,124 32,88 54,108" fill="#cbd5e1" stroke="#18181b" stroke-width="2.5" />
+          </g>
+          <g class="part-arm-r">
+            <path d="M 126 114 L 148 126" stroke="#18181b" stroke-width="4" stroke-linecap="round" />
+            <polygon points="150,124 168,88 146,108" fill="#cbd5e1" stroke="#18181b" stroke-width="2.5" />
+          </g>
+          <g class="part-head">
+            <rect x="74" y="42" width="14" height="36" rx="5" transform="rotate(-14 81 60)" fill="#22c55e" stroke="#18181b" stroke-width="3" />
+            <rect x="93" y="34" width="15" height="42" rx="5" fill="#16a34a" stroke="#18181b" stroke-width="3" />
+            <rect x="112" y="44" width="14" height="34" rx="5" transform="rotate(18 119 60)" fill="#86efac" stroke="#18181b" stroke-width="3" />
+            <rect x="74" y="72" width="52" height="76" rx="8" fill="#fefce8" stroke="#18181b" stroke-width="3.5" />
+            <ellipse cx="89" cy="96" rx="7" ry="4" fill="#18181b" />
+            <ellipse cx="111" cy="96" rx="7" ry="4" fill="#18181b" />
+            <path d="M 100 98 L 96 118 L 103 122" stroke="#166534" stroke-width="2.5" fill="none" stroke-linecap="round" />
+            <line x1="95" y1="132" x2="105" y2="132" stroke="#166534" stroke-width="2.5" stroke-linecap="round" />
+          </g>
+        `;
+      } else {
+        // greenblob
+        bodyMarkup = `
+          <g class="part-leg-l">
+            <path d="M 86 144 L 84 165" stroke="#18181b" stroke-width="14" stroke-linecap="round" />
+            <path d="M 86 144 L 84 165" stroke="#a3e635" stroke-width="8" stroke-linecap="round" />
+          </g>
+          <g class="part-leg-r">
+            <path d="M 114 144 L 116 165" stroke="#18181b" stroke-width="14" stroke-linecap="round" />
+            <path d="M 114 144 L 116 165" stroke="#a3e635" stroke-width="8" stroke-linecap="round" />
+          </g>
+          <g class="part-arm-l">
+            <path d="M 78 122 L 60 132" stroke="#18181b" stroke-width="12" stroke-linecap="round" />
+            <path d="M 78 122 L 60 132" stroke="#a3e635" stroke-width="6.5" stroke-linecap="round" />
+          </g>
+          <g class="part-arm-r">
+            <path d="M 122 122 L 140 132" stroke="#18181b" stroke-width="12" stroke-linecap="round" />
+            <path d="M 122 122 L 140 132" stroke="#a3e635" stroke-width="6.5" stroke-linecap="round" />
+          </g>
+          <g class="part-body">
+            <rect x="78" y="106" width="44" height="44" rx="18" fill="#a3e635" stroke="#18181b" stroke-width="3.5" />
+          </g>
+          <g class="part-head">
+            <ellipse cx="100" cy="76" rx="33" ry="30" fill="#a3e635" stroke="#18181b" stroke-width="3.5" />
+            <ellipse cx="85" cy="74" rx="9" ry="5.5" fill="#18181b" />
+            <ellipse cx="115" cy="74" rx="9" ry="5.5" fill="#18181b" />
+            <circle cx="82" cy="72" r="2.2" fill="#ffffff" />
+            <circle cx="112" cy="72" r="2.2" fill="#ffffff" />
+            <path d="M 76 60 L 96 70" stroke="#18181b" stroke-width="3" stroke-linecap="round" />
+            <path d="M 124 60 L 104 70" stroke="#18181b" stroke-width="3" stroke-linecap="round" />
+            <path d="M 88 94 Q 100 84 114 90" stroke="#18181b" stroke-width="3" fill="none" stroke-linecap="round" />
+          </g>
+        `;
+      }
+
+      return `
+        <svg viewBox="0 0 200 190" class="coach-svg anim-${animType} w-full h-full">
+          <ellipse cx="100" cy="174" rx="46" ry="8" fill="rgba(0,0,0,0.12)" />
+          <g class="rig-root">
+            ${isCore ? `<ellipse cx="100" cy="122" rx="22" ry="14" fill="#d4af37" class="core-glow" />` : ''}
+            ${bodyMarkup}
+          </g>
+          ${getMassageOverlay(animType)}
+        </svg>
+      `;
+    }
+
+    /* ---------------------------------------------------------
+       4. EXERCISE & MASSAGE LIBRARIES
+       --------------------------------------------------------- */
+    const EXERCISE_LIB = {
+      jumping_jacks: {
+        name: 'Bật Nhảy Dang Tay Chân',
+        en: 'Jumping Jacks',
+        animType: 'jumping_jack',
+        duration: 45,
+        rest: 15,
+        zone: 'Toàn thân • Khởi động',
+        kcal: 14,
+        steps: [
+          'Đứng thẳng, hai chân khép, hai tay thả lỏng dọc thân.',
+          'Bật nhảy nhẹ tách hai chân rộng hơn vai đồng thời vung hai tay lên cao chạm nhau.',
+          'Bật nhảy trở về tư thế ban đầu và lặp lại đều nhịp.'
+        ],
+        tips: 'Tiếp đất bằng mũi chân để giảm chấn động khớp gối, hít thở đều và giữ bụng hơi siết.',
+        youtubeQuery: 'Jumping Jacks proper form workout',
+      },
+      high_knees: {
+        name: 'Chạy Nâng Cao Đùi',
+        en: 'High Knees',
+        animType: 'high_knees',
+        duration: 40,
+        rest: 20,
+        zone: 'Đốt mỡ • Bụng dưới',
+        kcal: 16,
+        steps: [
+          'Đứng thẳng, chân rộng bằng hông, tay gập vuông góc.',
+          'Chạy tại chỗ, nâng luân phiên từng đầu gối lên ngang hông.',
+          'Đánh tay nhịp nhàng theo chân, giữ tốc độ ổn định.'
+        ],
+        tips: 'Không ngả người ra sau, luôn đáp bằng mũi chân nhẹ nhàng, siết cơ bụng dưới.',
+        youtubeQuery: 'High Knees exercise proper form',
+      },
+      squat: {
+        name: 'Squat Siết Đùi & Mông',
+        en: 'Bodyweight Squat',
+        animType: 'squat',
+        duration: 45,
+        rest: 15,
+        zone: 'Đùi • Mông',
+        kcal: 13,
+        steps: [
+          'Đứng hai chân rộng hơn vai một chút, mũi chân hơi chếch chữ V.',
+          'Đẩy hông ra sau và hạ người xuống như ngồi ghế cho đến khi đùi song song sàn.',
+          'Đạp gót chân đứng thẳng lên và siết chặt cơ mông ở đỉnh.'
+        ],
+        tips: 'Giữ lưng thẳng, mở ngực, đầu gối hướng theo mũi chân và không chụm vào trong.',
+        youtubeQuery: 'Bodyweight Squat proper form',
+      },
+      sumo_squat: {
+        name: 'Sumo Squat Đùi Trong',
+        en: 'Sumo Squat',
+        animType: 'squat',
+        duration: 45,
+        rest: 15,
+        zone: 'Đùi trong • Mông',
+        kcal: 13,
+        steps: [
+          'Bước hai chân rộng gấp rưỡi vai, mũi chân xoay ra ngoài 45 độ.',
+          'Hạ hông thẳng xuống dưới, hai tay chắp trước ngực giữ thăng bằng.',
+          'Đứng lên bằng lực gót chân và ép chặt đùi trong.'
+        ],
+        tips: 'Thân trên giữ thẳng đứng, không đổ người về trước, thở ra khi đứng lên.',
+        youtubeQuery: 'Sumo Squat bodyweight form',
+      },
+      lunge: {
+        name: 'Chùng Chân Luân Phiên',
+        en: 'Alternating Lunges',
+        animType: 'lunge',
+        duration: 45,
+        rest: 15,
+        zone: 'Đùi trước • Mông',
+        kcal: 14,
+        steps: [
+          'Đứng thẳng, hai tay chống hông hoặc chắp trước ngực.',
+          'Bước một chân lên trước, hạ gối sau gần chạm sàn tạo hai góc 90 độ.',
+          'Đạp chân trước lùi về vị trí cũ rồi đổi bên.'
+        ],
+        tips: 'Đầu gối chân trước không vượt quá mũi chân, giữ thân trên thẳng đứng.',
+        youtubeQuery: 'Alternating Lunges proper form',
+      },
+      plank: {
+        name: 'Plank Siết Bụng Chuẩn',
+        en: 'Forearm Plank',
+        animType: 'plank',
+        duration: 45,
+        rest: 15,
+        zone: 'Cơ lõi • Eo thon',
+        kcal: 10,
+        steps: [
+          'Chống hai khuỷu tay vuông góc ngay dưới vai, mũi chân chống sàn.',
+          'Nâng thân người tạo thành một đường thẳng từ đầu đến gót chân.',
+          'Siết chặt bụng và mông, giữ yên và hít thở đều.'
+        ],
+        tips: 'Tuyệt đối không võng lưng dưới hay đẩy mông quá cao. Mắt nhìn xuống sàn.',
+        youtubeQuery: 'Forearm Plank proper form',
+      },
+      side_plank: {
+        name: 'Plank Nghiêng Đốt Mỡ Eo',
+        en: 'Side Plank',
+        animType: 'side_plank',
+        duration: 40,
+        rest: 20,
+        zone: 'Cơ liên sườn • Eo',
+        kcal: 10,
+        steps: [
+          'Nằm nghiêng, chống khuỷu tay dưới thẳng hàng với vai.',
+          'Nâng hông lên khỏi sàn sao cho thân người tạo đường thẳng nghiêng.',
+          'Giữ 20 giây rồi đổi bên còn lại.'
+        ],
+        tips: 'Đẩy hông cao lên, không để vai bị rụt vào cổ, siết chặt hai bên eo.',
+        youtubeQuery: 'Side Plank proper form',
+      },
+      mountain_climber: {
+        name: 'Leo Núi Đốt Mỡ Bụng',
+        en: 'Mountain Climbers',
+        animType: 'mountain_climber',
+        duration: 40,
+        rest: 20,
+        zone: 'Bụng • Cardio',
+        kcal: 16,
+        steps: [
+          'Vào tư thế Plank cao, hai bàn tay chống thẳng dưới vai.',
+          'Kéo nhanh đầu gối phải về phía ngực, sau đó đổi sang gối trái liên tục.',
+          'Giữ hông thấp và ổn định trong suốt quá trình chạy.'
+        ],
+        tips: 'Không nhấp nhô mông quá cao, siết chặt cơ bụng để bảo vệ lưng dưới.',
+        youtubeQuery: 'Mountain Climbers proper form',
+      },
+      pushup: {
+        name: 'Chống Đẩy (Hoặc Quỳ Gối)',
+        en: 'Push-ups / Knee Push-ups',
+        animType: 'pushup',
+        duration: 40,
+        rest: 20,
+        zone: 'Tay sau • Ngực • Vai',
+        kcal: 12,
+        steps: [
+          'Chống hai tay rộng hơn vai một chút (có thể hạ gối xuống thảm nếu mới tập).',
+          'Hít vào, gập khuỷu tay hạ ngực gần chạm sàn.',
+          'Thở ra, đẩy mạnh người trở lại vị trí ban đầu.'
+        ],
+        tips: 'Khuỷu tay khép góc 45 độ so với thân, không xòe ngang chữ T để tránh đau vai.',
+        youtubeQuery: 'Knee Push ups proper form',
+      },
+      crunch: {
+        name: 'Gập Bụng Cơ Bản',
+        en: 'Abdominal Crunches',
+        animType: 'crunch',
+        duration: 45,
+        rest: 15,
+        zone: 'Bụng trên',
+        kcal: 11,
+        steps: [
+          'Nằm ngửa, co gối, bàn chân đặt phẳng trên sàn, tay đặt nhẹ sau tai.',
+          'Thở ra và dùng cơ bụng cuộn vai lên khỏi sàn khoảng 15–20cm.',
+          'Hít vào, hạ vai xuống từ từ có kiểm soát.'
+        ],
+        tips: 'Không dùng tay kéo gập cổ, mắt nhìn lên trần nhà, lưng dưới áp sát sàn.',
+        youtubeQuery: 'Abdominal Crunch proper form',
+      },
+      bicycle_crunch: {
+        name: 'Gập Bụng Đạp Xe',
+        en: 'Bicycle Crunches',
+        animType: 'bicycle_crunch',
+        duration: 45,
+        rest: 15,
+        zone: 'Bụng dưới • Eo',
+        kcal: 14,
+        steps: [
+          'Nằm ngửa, nâng hai chân khỏi sàn, tay đặt nhẹ sau đầu.',
+          'Xoay thân đưa khuỷu tay phải hướng về gối trái đồng thời duỗi thẳng chân phải.',
+          'Đổi bên liên tục như động tác đạp xe chậm rãi có kiểm soát.'
+        ],
+        tips: 'Làm chậm để cảm nhận cơ bụng xoắn, không đá chân quá nhanh gây võng lưng.',
+        youtubeQuery: 'Bicycle Crunches proper form',
+      },
+      glute_bridge: {
+        name: 'Nâng Hông Siết Mông',
+        en: 'Glute Bridge',
+        animType: 'glute_bridge',
+        duration: 45,
+        rest: 15,
+        zone: 'Mông • Đùi sau',
+        kcal: 11,
+        steps: [
+          'Nằm ngửa, co hai gối, bàn chân rộng bằng hông và đặt gần mông.',
+          'Thở ra, nhấn gót chân nâng hông lên cao cho đến khi vai-hông-gối thẳng hàng.',
+          'Siết chặt mông 1 giây ở đỉnh rồi hạ xuống chậm rãi.'
+        ],
+        tips: 'Không ưỡn lưng quá mức ở đỉnh, cảm nhận lực tập trung hoàn toàn ở cơ mông.',
+        youtubeQuery: 'Glute Bridge proper form',
+      },
+      burpee: {
+        name: 'Burpee Không Chống Đẩy',
+        en: 'Half Burpees',
+        animType: 'burpee',
+        duration: 40,
+        rest: 20,
+        zone: 'Đốt mỡ toàn thân',
+        kcal: 18,
+        steps: [
+          'Đứng thẳng, sau đó ngồi xổm đặt hai tay xuống sàn trước mũi chân.',
+          'Bật (hoặc bước) hai chân ra sau vào tư thế Plank cao.',
+          'Thu chân về phía tay rồi bật nhảy thẳng lên, vỗ tay qua đầu.'
+        ],
+        tips: 'Nếu mệt có thể bước từng chân thay vì bật nhảy, luôn siết bụng khi vào Plank.',
+        youtubeQuery: 'No pushup Burpee proper form',
+      },
+      stretch_full: {
+        name: 'Giãn Cơ Lườn & Hít Thở Sâu',
+        en: 'Full Body Side Stretch',
+        animType: 'stretch',
+        duration: 50,
+        rest: 10,
+        zone: 'Thư giãn • Thải nước',
+        kcal: 5,
+        steps: [
+          'Đứng hoặc ngồi thẳng, vươn hai tay đan vào nhau qua đầu.',
+          'Hít sâu, thở ra nhẹ nhàng nghiêng người sang phải kéo giãn toàn bộ lườn trái.',
+          'Giữ vài nhịp thở rồi đổi sang bên trái.'
+        ],
+        tips: 'Thả lỏng vai, không gồng cổ, hít sâu bằng mũi và thở chậm bằng miệng.',
+        youtubeQuery: 'Standing Side Stretch cooldown',
+      },
+    };
+
+    const MASSAGE_ROUTINE = [
+      {
+        id: 'm1',
+        name: 'Mở hạch bạch huyết xương đòn',
+        en: 'Collarbone Lymphatic Drainage',
+        animType: 'massage_neck',
+        duration: 45,
+        rest: 10,
+        zone: 'Xương đòn • Thải nước',
+        steps: [
+          'Đặt 2 ngón trỏ và giữa vào hõm trên xương đòn.',
+          'Ấn nhẹ nhàng và xoay tròn theo chiều hướng vào trong tim.',
+          'Lặp lại nhịp chậm rãi giúp khơi thông dòng chảy bạch huyết.'
+        ],
+        tips: 'Thoa toner/kem dưỡng ẩm trước khi massage. Chỉ dùng lực rất nhẹ, không ấn đau.',
+        youtubeQuery: 'Collarbone lymphatic drainage massage',
+      },
+      {
+        id: 'm2',
+        name: 'Vuốt dọc cơ cổ ức đòn chũm',
+        en: 'Neck Lymphatic Sweep',
+        animType: 'massage_neck',
+        duration: 50,
+        rest: 10,
+        zone: 'Cổ • Giảm sưng',
+        steps: [
+          'Nghiêng nhẹ đầu sang một bên để lộ rõ dải cơ cổ.',
+          'Dùng 3 đầu ngón tay vuốt từ sau dái tai dọc xuống xương đòn.',
+          'Thực hiện 25 giây mỗi bên để thoát dịch ứ đọng.'
+        ],
+        tips: 'Luôn vuốt theo một chiều TỪ TRÊN XUỐNG DƯỚI, không vuốt ngược lại.',
+        youtubeQuery: 'Neck lymphatic drainage face slimming massage',
+      },
+      {
+        id: 'm3',
+        name: 'Ngửa cổ hôn trần đánh tan nọng cằm',
+        en: 'Ceiling Kiss Chin Lift',
+        animType: 'massage_jaw',
+        duration: 50,
+        rest: 10,
+        zone: 'Nọng cằm • Cổ trước',
+        steps: [
+          'Ngồi thẳng lưng, thả lỏng vai, từ từ ngửa cổ nhìn lên trần nhà.',
+          'Chu môi như đang hôn trần nhà và giữ căng vùng dưới cằm 5 giây.',
+          'Thả lỏng môi, lặp lại liên tục trong suốt thời gian đếm.'
+        ],
+        tips: 'Giữ vai hạ thấp, không nhăn trán, cảm nhận vùng da dưới cằm được kéo căng rõ rệt.',
+        youtubeQuery: 'Kiss the ceiling double chin exercise',
+      },
+      {
+        id: 'm4',
+        name: 'Miết xương quai hàm tạo V-line',
+        en: 'Jawline Sculpting Glide',
+        animType: 'massage_jaw',
+        duration: 60,
+        rest: 10,
+        zone: 'Viền hàm • V-line',
+        steps: [
+          'Gập ngón trỏ và ngón giữa tạo thành hình chữ V kẹp lấy xương hàm ở cằm.',
+          'Miết dứt khoát từ giữa cằm men theo viền xương hàm lên tận mang tai.',
+          'Lặp lại đều hai bên với lực vừa phải.'
+        ],
+        tips: 'Đảm bảo da đủ độ trơn bằng dầu dưỡng hoặc kem để tay lướt mượt, không kéo rát da.',
+        youtubeQuery: 'Jawline sculpting V-line face massage',
+      },
+      {
+        id: 'm5',
+        name: 'Đẩy nâng cơ gò má chống chảy xệ',
+        en: 'Cheekbone Lift & Depuff',
+        animType: 'massage_cheek',
+        duration: 50,
+        rest: 10,
+        zone: 'Gò má • Giảm tích nước',
+        steps: [
+          'Đặt phần gò bàn tay (gốc lòng bàn tay) ngay dưới xương gò má.',
+          'Ấn nhẹ nâng lên và đẩy chéo ra phía thái dương.',
+          'Giữ 2 giây ở thái dương rồi lặp lại nhịp nhàng.'
+        ],
+        tips: 'Không kéo mạnh làm nhăn đuôi mắt, giữ nhịp thở thư giãn.',
+        youtubeQuery: 'Cheekbone lifting face massage reduce puffiness',
+      },
+      {
+        id: 'm6',
+        name: 'Ấn huyệt hốc mắt & thái dương',
+        en: 'Eye Socket & Temple Acupressure',
+        animType: 'massage_tap',
+        duration: 45,
+        rest: 10,
+        zone: 'Bọng mắt • Thái dương',
+        steps: [
+          'Dùng ngón áp út ấn nhẹ vào đầu chân mày, sau đó lướt dọc xương dưới mắt ra thái dương.',
+          'Day tròn nhẹ nhàng vùng thái dương 3 vòng.',
+          'Lặp lại giúp giảm sưng bọng mắt sáng sớm tức thì.'
+        ],
+        tips: 'Vùng da mắt rất mỏng, chỉ dùng ngón áp út với lực nhẹ tựa lông hồng.',
+        youtubeQuery: 'Eye depuffing massage morning routine',
+      },
+      {
+        id: 'm7',
+        name: 'Vuốt trán & nâng cung chân mày',
+        en: 'Forehead Smooth & Brow Lift',
+        animType: 'massage_cheek',
+        duration: 45,
+        rest: 10,
+        zone: 'Trán • Thư giãn cơ mặt',
+        steps: [
+          'Đặt các đầu ngón tay ở giữa trán, ngay trên chân mày.',
+          'Vuốt nhẹ hướng lên trên và tỏa sang hai bên thái dương.',
+          'Thực hiện chậm rãi để xóa tan căng thẳng vùng trán.'
+        ],
+        tips: 'Giữ mắt thư giãn, không nhíu mày trong khi thực hiện.',
+        youtubeQuery: 'Forehead smoothing brow lift massage',
+      },
+      {
+        id: 'm8',
+        name: 'Xoay khớp vai mở lồng ngực',
+        en: 'Shoulder Rolls Posture Open',
+        animType: 'massage_shoulder',
+        duration: 50,
+        rest: 10,
+        zone: 'Vai • Chống gù cổ',
+        steps: [
+          'Ngồi thẳng, đặt nhẹ đầu ngón tay lên hai mỏm vai.',
+          'Xoay khuỷu tay vẽ vòng tròn lớn từ trước lên trên rồi ép ra sau.',
+          'Hạ vai xuống xa tai để mở rộng lồng ngực.'
+        ],
+        tips: 'Vai mở giúp cổ trông thon dài hơn và giảm áp lực gây nọng cằm.',
+        youtubeQuery: 'Shoulder rolls posture exercise',
+      },
+      {
+        id: 'm9',
+        name: 'Kéo giãn cơ cổ nghiêng & cơ thang',
+        en: 'Lateral Neck & Trap Stretch',
+        animType: 'massage_neck',
+        duration: 60,
+        rest: 10,
+        zone: 'Cổ vai gáy',
+        steps: [
+          'Đặt tay phải lên thái dương trái, nhẹ nhàng nghiêng đầu sang phải.',
+          'Tay trái thả lỏng hướng xuống sàn để cảm nhận cơ cổ trái căng giãn (30 giây).',
+          'Đổi bên còn lại giữ 30 giây.'
+        ],
+        tips: 'Không kéo giật mạnh, chỉ dùng trọng lượng tự nhiên của cánh tay.',
+        youtubeQuery: 'Lateral neck trapezius stretch',
+      },
+      {
+        id: 'm10',
+        name: 'Bóp nhẹ sau gáy & vỗ mặt thư giãn',
+        en: 'Nape Release & Face Tapping',
+        animType: 'massage_tap',
+        duration: 50,
+        rest: 0,
+        zone: 'Sau gáy • Hoàn tất',
+        steps: [
+          'Dùng hai tay bóp nhẹ nhàng dọc cơ sau gáy từ chân tóc xuống vai trong 25 giây.',
+          'Sau đó dùng đầu ngón tay vỗ mưa nhẹ khắp hai má và cằm trong 25 giây.',
+          'Hít một hơi thật sâu và cảm nhận gương mặt nhẹ bẫng.'
+        ],
+        tips: 'Vỗ nhẹ giúp tăng tuần hoàn máu, giúp da hồng hào và hấp thụ dưỡng chất tốt hơn.',
+        youtubeQuery: 'Face tapping relaxation massage',
+      },
+    ];
+
+    /* ---------------------------------------------------------
+       5. GENERATE 30-DAY DIVERSE WORKOUT PLAN (~15-20 MINS/DAY)
+       --------------------------------------------------------- */
+    const WORKOUT_THEMES = [
+      { title: 'Khởi Động Đốt Mỡ Toàn Thân', focus: 'Toàn thân & Cardio', keys: ['jumping_jacks', 'squat', 'mountain_climber', 'crunch', 'lunge', 'plank', 'glute_bridge', 'stretch_full'] },
+      { title: 'Siết Eo & Đánh Tan Mỡ Bụng', focus: 'Bụng & Cơ lõi', keys: ['high_knees', 'plank', 'bicycle_crunch', 'mountain_climber', 'side_plank', 'crunch', 'glute_bridge', 'stretch_full'] },
+      { title: 'Săn Chắc Đùi & Nâng Mông', focus: 'Thân dưới', keys: ['jumping_jacks', 'squat', 'sumo_squat', 'lunge', 'glute_bridge', 'high_knees', 'plank', 'stretch_full'] },
+      { title: 'HIIT Đốt Calo Cấp Tốc', focus: 'Đốt mỡ cường độ vừa', keys: ['jumping_jacks', 'burpee', 'high_knees', 'squat', 'mountain_climber', 'bicycle_crunch', 'plank', 'stretch_full'] },
+      { title: 'Thon Gọn Tay Vai & Bụng Trên', focus: 'Thân trên & Core', keys: ['jumping_jacks', 'pushup', 'plank', 'side_plank', 'crunch', 'mountain_climber', 'pushup', 'stretch_full'] },
+      { title: 'Siết Cơ Tổng Hợp Không Dụng Cụ', focus: 'Toàn thân săn chắc', keys: ['high_knees', 'sumo_squat', 'pushup', 'lunge', 'bicycle_crunch', 'glute_bridge', 'burpee', 'stretch_full'] },
+    ];
+
+    const RECOVERY_THEME = {
+      title: 'Phục Hồi Nhẹ & Giãn Cơ Thải Nước',
+      focus: 'Nhẹ nhàng • Giãn cơ',
+      isRecovery: true,
+      keys: ['stretch_full', 'glute_bridge', 'plank', 'crunch', 'sumo_squat', 'side_plank', 'stretch_full'],
+    };
+
+    const THIRTY_DAY_PLAN = Array.from({ length: 30 }, (_, idx) => {
+      const dayNum = idx + 1;
+      const isRec = dayNum % 7 === 0;
+      const tpl = isRec ? RECOVERY_THEME : WORKOUT_THEMES[(idx + Math.floor(idx / 6)) % WORKOUT_THEMES.length];
+      // Build 2-round circuit or extended sequence totaling ~15-18 mins
+      const mainKeys = tpl.keys;
+      const exercises = [];
+      // Round 1
+      mainKeys.forEach((k) => {
+        const base = EXERCISE_LIB[k];
+        exercises.push({ ...base, round: 1 });
+      });
+      // Round 2 (repeat core fat-burn moves to reach 15-18 mins cleanly)
+      const round2Keys = isRec ? mainKeys.slice(1, 6) : mainKeys.slice(0, 7);
+      round2Keys.forEach((k) => {
+        const base = EXERCISE_LIB[k];
+        exercises.push({ ...base, round: 2 });
+      });
+      // Final cool-down
+      exercises.push({ ...EXERCISE_LIB.stretch_full, round: 2 });
+
+      const totalSec = exercises.reduce((acc, e) => acc + e.duration + e.rest, 0);
+      const totalMins = Math.round(totalSec / 60);
+      const totalKcal = exercises.reduce((acc, e) => acc + e.kcal, 0);
+
+      return {
+        day: dayNum,
+        title: tpl.title,
+        focus: tpl.focus,
+        isRecovery: !!tpl.isRecovery,
+        minutes: totalMins,
+        kcal: totalKcal,
+        exercises,
+      };
+    });
+
+    /* ---------------------------------------------------------
+       6. STATE & LOCALSTORAGE PERSISTENCE
+       --------------------------------------------------------- */
+    const STORAGE_KEY = 'velvet_burn_30_state_v1';
+
+    function getTodayStr() {
+      const d = new Date();
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    }
+
+    function generateDayModels() {
+      const map = {};
+      let prev = null;
+      for (let d = 1; d <= 30; d++) {
+        const choices = COACH_MODELS.map((m) => m.id).filter((id) => id !== prev);
+        const pick = choices[Math.floor(Math.random() * choices.length)];
+        map[d] = pick;
+        prev = pick;
+      }
+      return map;
+    }
+
+    function defaultState() {
+      return {
+        lastDate: getTodayStr(),
+        currentDay: 1,
+        completedDays: [],
+        dayModels: generateDayModels(),
+        waterCups: 0,
+        goals: [
+          { id: 'g1', text: 'Hoàn thành bài tập 15–20 phút hôm nay', done: false },
+          { id: 'g2', text: 'Thực hiện bài Massage mặt – cổ – vai – gáy', done: false },
+          { id: 'g3', text: 'Uống đủ 8 ly nước (2 lít) đào thải tích nước', done: false },
+          { id: 'g4', text: 'Ăn đúng khung thực đơn & 1 quả chuối bữa phụ', done: false },
+          { id: 'g5', text: 'Không ăn vặt vượt 150 kcal & hạn chế đồ mặn', done: false },
+          { id: 'g6', text: 'Ngủ sớm trước 23:30 để cơ thể phục hồi', done: false },
+        ],
+        meals: {
+          breakfast: { done: false, note: 'Bánh mì ăn liền (~280 kcal) — Kèm nước lọc hoặc 1 quả trứng luộc' },
+          lunch: { done: false, note: 'Cơm nhà cân bằng (~450 kcal) — 1 chén cơm + đạm nạc + nhiều rau xanh' },
+          snack: { done: false, note: '1 quả chuối (~95 kcal) — Giàu Kali giúp giảm sưng mặt & tích nước' },
+          dinner: { done: false, note: 'Bữa tối nhẹ giảm tinh bột (~380 kcal) — Kết thúc ăn trước 20:00' },
+        },
+        snackCalories: 0,
+        snackLogs: [],
+        soundEnabled: true,
+        playerDarkBasic: false,
+        aiHistory: [
+          {
+            role: 'ai',
+            text: 'Chào bạn! Mình là Trợ Lý AI Fit & Beauty của Velvet Burn 30 ✨ Bạn cần tính calo món ăn vặt, đổi món bữa trưa, hay mẹo giảm tích nước mặt thì cứ nhắn mình nhé!',
+          },
+        ],
+      };
+    }
+
+    let state = (() => {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultState();
+        const parsed = JSON.parse(raw);
+        // Daily reset for daily checklist/water/meals if new calendar day
+        if (parsed.lastDate !== getTodayStr()) {
+          parsed.lastDate = getTodayStr();
+          parsed.waterCups = 0;
+          parsed.snackCalories = 0;
+          parsed.snackLogs = [];
+          parsed.goals = (parsed.goals || defaultState().goals).map((g) => ({ ...g, done: false }));
+          Object.keys(parsed.meals || {}).forEach((k) => { parsed.meals[k].done = false; });
+        }
+        if (!parsed.dayModels) parsed.dayModels = generateDayModels();
+        return { ...defaultState(), ...parsed };
+      } catch (e) {
+        return defaultState();
+      }
+    })();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        // Ignore storage quota errors
+      }
+    }
+
+    function showToast(msg) {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      el.className = 'glass-card px-4 py-2.5 rounded-2xl text-xs sm:text-sm font-medium text-gold-300 shadow-xl border border-gold-500/40 pointer-events-auto';
+      el.textContent = msg;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.style.opacity = '0';
+        el.style.transition = 'opacity 0.3s ease';
+        setTimeout(() => el.remove(), 300);
+      }, 2600);
+    }
+
+    function getModelById(id) {
+      return COACH_MODELS.find((m) => m.id === id) || COACH_MODELS[0];
+    }
+
+    function getTodayCoachId() {
+      return state.dayModels[state.currentDay] || COACH_MODELS[0].id;
+    }
+
+    /* ---------------------------------------------------------
+       7. NAVIGATION & RENDERING ALL TABS
+       --------------------------------------------------------- */
+    let activeTab = 'home';
+
+    function switchTab(tab) {
+      activeTab = tab;
+      document.querySelectorAll('.tab-section').forEach((s) => s.classList.add('hidden'));
+      const target = document.getElementById(`tab-${tab}`);
+      if (target) target.classList.remove('hidden');
+
+      // Update Desktop Nav
+      document.querySelectorAll('#desktop-nav .nav-btn').forEach((btn) => {
+        const isAct = btn.dataset.tab === tab;
+        btn.className = `nav-btn w-full flex items-center gap-3 px-4 py-3 rounded-xl text-sm font-medium transition-all ${
+          isAct
+            ? 'bg-gradient-to-r from-wine-700/90 to-wine-800/70 text-gold-300 border border-gold-500/40 shadow'
+            : 'text-white/75 hover:bg-white/5 hover:text-white'
+        }`;
+      });
+
+      // Update Mobile Nav
+      document.querySelectorAll('#mobile-nav .nav-btn-mob').forEach((btn) => {
+        const isAct = btn.dataset.tab === tab;
+        btn.className = `nav-btn-mob flex flex-col items-center gap-0.5 px-2.5 py-1.5 rounded-xl text-[11px] font-medium transition-all ${
+          isAct ? 'text-gold-300 bg-wine-700/60 border border-gold-500/30' : 'text-white/65'
+        }`;
+      });
+
+      renderCurrentTab();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderSidebarCoach() {
+      const m = getModelById(getTodayCoachId());
+      const box = document.getElementById('sidebar-coach-mini');
+      if (!box) return;
+      box.innerHTML = `
+        <div class="w-12 h-12 rounded-xl bg-white/10 p-1 shrink-0">${renderCoachSVG(m.id, 'idle', state.currentDay)}</div>
+        <div class="min-w-0">
+          <p class="text-xs font-bold text-white truncate">${m.name}</p>
+          <p class="text-[11px] text-gold-300/80">${m.sfxLabel}</p>
+        </div>
+      `;
+    }
+
+    function renderCurrentTab() {
+      renderSidebarCoach();
+      if (activeTab === 'home') renderHomeTab();
+      if (activeTab === 'workout') renderWorkoutTab();
+      if (activeTab === 'massage') renderMassageTab();
+      if (activeTab === 'meals') renderMealsTab();
+      if (activeTab === 'ai') renderAiTab();
+    }
+
+    /* ---------------- TAB 1: HOME & MINI-GOALS ---------------- */
+    function renderHomeTab() {
+      const el = document.getElementById('tab-home');
+      const dayPlan = THIRTY_DAY_PLAN[state.currentDay - 1];
+      const coach = getModelById(getTodayCoachId());
+      const doneGoals = state.goals.filter((g) => g.done).length;
+      const goalPct = state.goals.length ? Math.round((doneGoals / state.goals.length) * 100) : 0;
+
+      el.innerHTML = `
+        <!-- Hero Card -->
+        <div class="glass-card rounded-3xl p-5 sm:p-6 relative overflow-hidden">
+          <div class="flex flex-col sm:flex-row items-center justify-between gap-5">
+            <div class="space-y-3 text-center sm:text-left flex-1">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-wine-700/70 border border-gold-500/30 text-xs font-semibold text-gold-300">
+                <span>🔥 Ngày ${state.currentDay} / 30</span>
+                <span>•</span>
+                <span>Đã xong ${state.completedDays.length} ngày</span>
+              </div>
+              <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white leading-snug">
+                ${dayPlan.title}
+              </h2>
+              <p class="text-xs sm:text-sm text-mauve">
+                ⏱ ${dayPlan.minutes} phút • 🔥 ~${dayPlan.kcal} kcal • 🏋️‍♀️ Không dụng cụ
+              </p>
+              <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2.5 pt-1">
+                <button onclick="startWorkoutDay(${state.currentDay})" class="btn-gold px-5 py-3 rounded-2xl text-sm flex items-center gap-2">
+                  ▶ Bắt đầu tập Ngày ${state.currentDay}
+                </button>
+                <button onclick="startMassageRoutine(0)" class="btn-wine px-4 py-3 rounded-2xl text-sm font-semibold">
+                  💆‍♀️ Massage Mặt & Cổ
+                </button>
+              </div>
+            </div>
+
+            <!-- Today's Random Coach -->
+            <div class="glass-card-soft rounded-2xl p-4 w-full sm:w-52 flex flex-col items-center text-center">
+              <div class="w-28 h-28 cursor-pointer" onclick="playModelSfx('${coach.id}')" title="Bấm nghe âm thanh">${renderCoachSVG(coach.id, 'idle', state.currentDay)}</div>
+              <p class="text-xs font-bold text-gold-300 mt-1">${coach.name}</p>
+              <p class="text-[11px] text-white/70 mt-0.5 line-clamp-2">"${coach.tagline}"</p>
+              <div class="flex gap-1.5 mt-2.5 w-full">
+                <button onclick="playModelSfx('${coach.id}')" class="flex-1 py-1.5 rounded-lg bg-white/10 hover:bg-white/15 text-[11px] font-semibold">🔊 Nghe</button>
+                <button onclick="randomizeTodayCoach()" class="flex-1 py-1.5 rounded-lg bg-gold-500/20 hover:bg-gold-500/30 text-gold-300 text-[11px] font-semibold">🎲 Đổi</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Daily Mini-Goals & Water Tracker Grid -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+          <!-- Mini Goals Checklist -->
+          <div class="lg:col-span-2 glass-card rounded-3xl p-5 space-y-4">
+            <div class="flex items-center justify-between">
+              <div>
+                <h3 class="font-serif text-lg font-bold gold-gradient-text">Mục Tiêu Nhỏ Hôm Nay</h3>
+                <p class="text-xs text-white/65">Tích từng bước nhỏ để tạo cảm giác thành tựu</p>
+              </div>
+              <span class="text-lg font-extrabold text-gold-300">${goalPct}%</span>
+            </div>
+
+            <div class="w-full h-2.5 bg-white/10 rounded-full overflow-hidden">
+              <div class="h-full bg-gradient-to-r from-wine-600 via-mauve to-gold-400 transition-all duration-300" style="width: ${goalPct}%"></div>
+            </div>
+
+            <div class="space-y-2">
+              ${state.goals
+                .map(
+                  (g) => `
+                <div class="flex items-center justify-between gap-3 p-3 rounded-2xl transition ${
+                  g.done ? 'bg-gold-500/15 border border-gold-500/35' : 'bg-white/5 border border-white/5 hover:bg-white/10'
+                }">
+                  <label class="flex items-center gap-3 cursor-pointer flex-1">
+                    <input type="checkbox" ${g.done ? 'checked' : ''} onchange="toggleGoal('${g.id}')" class="w-5 h-5 accent-[#d4af37] rounded cursor-pointer" />
+                    <span class="text-sm ${g.done ? 'line-through text-gold-300/80' : 'text-white/90'}">${g.text}</span>
+                  </label>
+                  ${
+                    g.custom
+                      ? `<button onclick="deleteGoal('${g.id}')" class="text-xs text-white/40 hover:text-red-400 px-1.5">✕</button>`
+                      : ''
+                  }
+                </div>
+              `
+                )
+                .join('')}
+            </div>
+
+            <!-- Add Custom Goal -->
+            <form onsubmit="addCustomGoal(event)" class="flex gap-2 pt-1">
+              <input id="new-goal-input" type="text" placeholder="Thêm mục tiêu nhỏ của riêng bạn..." class="flex-1 bg-white/5 border border-gold-500/25 rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-white placeholder-white/40 focus:outline-none focus:border-gold-400" />
+              <button type="submit" class="btn-wine px-4 py-2.5 rounded-xl text-xs font-bold">+ Thêm</button>
+            </form>
+          </div>
+
+          <!-- Water Tracker (8 Cups / 2L) -->
+          <div class="glass-card rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div>
+              <h3 class="font-serif text-lg font-bold gold-gradient-text">Uống Nước Thải Tích Nước</h3>
+              <p class="text-xs text-white/65 mt-0.5">Mục tiêu: 8 ly (2 lít/ngày)</p>
+            </div>
+
+            <div class="text-center py-2">
+              <div class="text-4xl font-extrabold text-white">${state.waterCups} <span class="text-lg text-gold-300 font-semibold">/ 8 ly</span></div>
+              <p class="text-xs text-mauve mt-1">${(state.waterCups * 0.25).toFixed(2)} lít đã uống</p>
+              <div class="grid grid-cols-4 gap-2 mt-4">
+                ${Array.from({ length: 8 }, (_, i) => `
+                  <button onclick="setWaterCups(${i + 1})" class="py-2 rounded-xl text-lg transition ${
+                    i < state.waterCups ? 'bg-sky-500/30 border border-sky-400/60 scale-105' : 'bg-white/5 border border-white/10 opacity-45'
+                  }">💧</button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="flex gap-2">
+              <button onclick="changeWater(1)" class="btn-gold flex-1 py-2.5 rounded-xl text-xs">+1 Ly Nước</button>
+              <button onclick="changeWater(-1)" class="btn-wine px-3.5 py-2.5 rounded-xl text-xs">-1</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function toggleGoal(id) {
+      const g = state.goals.find((x) => x.id === id);
+      if (!g) return;
+      g.done = !g.done;
+      saveState();
+      renderHomeTab();
+      if (state.goals.every((x) => x.done)) {
+        playCelebrationChime();
+        showToast('🎉 Quá đỉnh! Bạn đã hoàn thành 100% mục tiêu hôm nay!');
+      }
+    }
+
+    function addCustomGoal(e) {
+      e.preventDefault();
+      const input = document.getElementById('new-goal-input');
+      const txt = input.value.trim();
+      if (!txt) return;
+      state.goals.push({ id: 'c_' + Date.now(), text: txt, done: false, custom: true });
+      saveState();
+      renderHomeTab();
+    }
+
+    function deleteGoal(id) {
+      state.goals = state.goals.filter((g) => g.id !== id);
+      saveState();
+      renderHomeTab();
+    }
+
+    function changeWater(delta) {
+      state.waterCups = Math.max(0, Math.min(8, state.waterCups + delta));
+      if (state.waterCups === 8) {
+        const wg = state.goals.find((g) => g.id === 'g3');
+        if (wg && !wg.done) {
+          wg.done = true;
+          playCelebrationChime();
+          showToast('💧 Đủ 2 lít nước! Đã tự tích mục tiêu uống nước!');
+        }
+      }
+      saveState();
+      renderHomeTab();
+    }
+
+    function setWaterCups(n) {
+      state.waterCups = n;
+      if (n === 8) {
+        const wg = state.goals.find((g) => g.id === 'g3');
+        if (wg) wg.done = true;
+      }
+      saveState();
+      renderHomeTab();
+    }
+
+    function randomizeTodayCoach() {
+      const cur = getTodayCoachId();
+      const others = COACH_MODELS.filter((m) => m.id !== cur);
+      const next = others[Math.floor(Math.random() * others.length)];
+      state.dayModels[state.currentDay] = next.id;
+      saveState();
+      playModelSfx(next.id);
+      renderCurrentTab();
+      showToast(`🎭 Đã đổi Coach hôm nay sang ${next.name}!`);
+    }
+
+    /* ---------------- TAB 2: 30-DAY WORKOUT PLAN ---------------- */
+    function renderWorkoutTab() {
+      const el = document.getElementById('tab-workout');
+      const pct = Math.round((state.completedDays.length / 30) * 100);
+
+      el.innerHTML = `
+        <div class="glass-card rounded-3xl p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 class="font-serif text-2xl font-bold gold-gradient-text">Lộ Trình 30 Ngày Siết Cơ & Đốt Mỡ</h2>
+            <p class="text-xs sm:text-sm text-mauve mt-1">15–20 phút/ngày • Không dụng cụ • Ngày 7, 14, 21, 28 là ngày giãn cơ nhẹ</p>
+          </div>
+          <div class="flex items-center gap-3">
+            <div class="text-right">
+              <p class="text-xs text-white/65">Tiến độ</p>
+              <p class="text-lg font-extrabold text-gold-300">${state.completedDays.length}/30 ngày (${pct}%)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+          ${THIRTY_DAY_PLAN.map((d) => {
+            const isDone = state.completedDays.includes(d.day);
+            const isCurr = state.currentDay === d.day;
+            const coach = getModelById(state.dayModels[d.day]);
+            return `
+              <button onclick="openDayModal(${d.day})" class="text-left rounded-2xl p-3.5 transition-all relative overflow-hidden ${
+                isCurr
+                  ? 'glass-card border-gold-400 ring-2 ring-gold-400/40'
+                  : isDone
+                  ? 'bg-emerald-950/50 border border-emerald-500/40 hover:border-emerald-400'
+                  : 'glass-card-soft hover:border-gold-500/40'
+              }">
+                <div class="flex items-center justify-between mb-1.5">
+                  <span class="text-xs font-extrabold ${isCurr ? 'text-gold-300' : 'text-white/90'}">Ngày ${d.day}</span>
+                  ${isDone ? '<span class="text-xs bg-emerald-500/20 text-emerald-300 px-1.5 py-0.5 rounded-md font-bold">✓</span>' : ''}
+                  ${d.isRecovery && !isDone ? '<span class="text-[10px] bg-mauve/25 text-mauve px-1.5 py-0.5 rounded-md font-semibold">Nhẹ</span>' : ''}
+                </div>
+                <p class="text-xs font-semibold text-white line-clamp-2 min-h-[32px]">${d.title}</p>
+                <div class="flex items-center justify-between mt-2.5 pt-2 border-t border-white/10 text-[11px] text-white/65">
+                  <span>⏱ ${d.minutes}p</span>
+                  <span class="truncate max-w-[75px] text-gold-300/90">${coach.name.split(' ')[0]}</span>
+                </div>
+              </button>
+            `;
+          }).join('')}
+        </div>
+      `;
+    }
+
+    let previewingDay = 1;
+    function openDayModal(dayNum) {
+      previewingDay = dayNum;
+      const d = THIRTY_DAY_PLAN[dayNum - 1];
+      const coach = getModelById(state.dayModels[dayNum]);
+      document.getElementById('day-modal-badge').textContent = `Ngày ${d.day} • ${d.focus} • ~${d.minutes} phút • ~${d.kcal} kcal`;
+      document.getElementById('day-modal-title').textContent = d.title;
+
+      const body = document.getElementById('day-modal-body');
+      body.innerHTML = `
+        <div class="glass-card-soft rounded-2xl p-3.5 flex items-center gap-3.5">
+          <div class="w-16 h-16 shrink-0">${renderCoachSVG(coach.id, 'idle', dayNum)}</div>
+          <div>
+            <p class="text-xs text-gold-300 font-bold">Coach phụ trách Ngày ${d.day}: ${coach.name}</p>
+            <p class="text-xs text-white/75 mt-0.5">"${coach.tagline}"</p>
+          </div>
+        </div>
+        <div class="space-y-2">
+          ${d.exercises
+            .map(
+              (ex, i) => `
+            <div class="flex items-center justify-between gap-3 p-3 rounded-xl bg-white/5 border border-white/5">
+              <div class="min-w-0">
+                <p class="text-xs sm:text-sm font-semibold text-white truncate">${i + 1}. ${ex.name} <span class="text-[11px] text-mauve font-normal">(Hiệp ${ex.round})</span></p>
+                <p class="text-[11px] text-white/60">${ex.zone} • Tập ${ex.duration}s / Nghỉ ${ex.rest}s</p>
+              </div>
+              <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(ex.youtubeQuery)}" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[11px] px-2.5 py-1 rounded-lg bg-red-600/80 hover:bg-red-600 text-white font-semibold">▶ YT</a>
+            </div>
+          `
+            )
+            .join('')}
+        </div>
+      `;
+
+      document.getElementById('day-modal-start-btn').onclick = () => {
+        closeDayModal();
+        startWorkoutDay(dayNum);
+      };
+      document.getElementById('day-modal').classList.remove('hidden');
+    }
+
+    function closeDayModal() {
+      document.getElementById('day-modal').classList.add('hidden');
+    }
+
+    function randomizeDayModalCoach() {
+      const cur = state.dayModels[previewingDay];
+      const others = COACH_MODELS.filter((m) => m.id !== cur);
+      const next = others[Math.floor(Math.random() * others.length)];
+      state.dayModels[previewingDay] = next.id;
+      saveState();
+      playModelSfx(next.id);
+      openDayModal(previewingDay);
+      renderWorkoutTab();
+    }
+
+    /* ---------------- TAB 3: MASSAGE ROUTINE ---------------- */
+    function renderMassageTab() {
+      const el = document.getElementById('tab-massage');
+      el.innerHTML = `
+        <div class="glass-card rounded-3xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-gold-300">Giảm Nọng • Giảm Mỡ Mặt • Thải Tích Nước</span>
+            <h2 class="font-serif text-2xl font-bold text-white mt-1">Massage Mặt, Cổ, Vai, Gáy</h2>
+            <p class="text-xs sm:text-sm text-mauve mt-1">10 động tác không trùng lặp (~10 phút) • Không cần dụng cụ • Có mũi tên hướng vuốt</p>
+          </div>
+          <button onclick="startMassageRoutine(0)" class="btn-gold px-5 py-3 rounded-2xl text-sm shrink-0">
+            💆‍♀️ Bắt đầu toàn bộ 10 bước
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5">
+          ${MASSAGE_ROUTINE.map(
+            (m, idx) => `
+            <div class="glass-card-soft rounded-2xl p-4 flex flex-col justify-between gap-3">
+              <div class="flex items-start justify-between gap-3">
+                <div>
+                  <span class="text-[11px] font-bold text-gold-300">Bước ${idx + 1} • ${m.duration} giây</span>
+                  <h3 class="text-sm sm:text-base font-bold text-white mt-0.5">${m.name}</h3>
+                  <p class="text-xs text-mauve mt-0.5">${m.zone}</p>
+                </div>
+                <button onclick="startMassageRoutine(${idx})" class="btn-wine px-3 py-1.5 rounded-xl text-xs font-bold shrink-0">▶ Tập</button>
+              </div>
+              <p class="text-xs text-white/75 leading-relaxed">${m.steps[0]} ${m.steps[1]}</p>
+              <div class="flex items-center justify-between pt-2 border-t border-white/10 text-[11px]">
+                <span class="text-amber-300/90 truncate pr-2">💡 ${m.tips}</span>
+                <a href="https://www.youtube.com/results?search_query=${encodeURIComponent(m.youtubeQuery)}" target="_blank" rel="noopener noreferrer" class="text-red-400 hover:text-red-300 font-semibold shrink-0">▶ YouTube</a>
+              </div>
+            </div>
+          `
+          ).join('')}
+        </div>
+      `;
+    }
+
+    /* ---------------- TAB 4: MEALS & SNACKING SCHEDULE ---------------- */
+    function renderMealsTab() {
+      const el = document.getElementById('tab-meals');
+      const snackPct = Math.min(100, Math.round((state.snackCalories / 150) * 100));
+      const isOver = state.snackCalories > 150;
+
+      const mealCards = [
+        { key: 'breakfast', time: '06:30 – 07:30', title: 'Bữa Sáng (Mặc định: Bánh mì ăn liền)', kcal: '~280 kcal', icon: '🥐' },
+        { key: 'lunch', time: '11:30 – 13:00', title: 'Bữa Trưa (Cơm nhà cân bằng)', kcal: '~450 kcal', icon: '🍱' },
+        { key: 'snack', time: '15:30 – 16:30', title: 'Bữa Phụ Chiều (Mặc định: 1 quả chuối)', kcal: '~95 kcal', icon: '🍌' },
+        { key: 'dinner', time: '18:00 – 19:30', title: 'Bữa Tối Nhẹ (Giảm tinh bột)', kcal: '~380 kcal', icon: '🥗' },
+      ];
+
+      el.innerHTML = `
+        <div class="glass-card rounded-3xl p-5">
+          <h2 class="font-serif text-2xl font-bold gold-gradient-text">Thực Đơn Giảm Cân Cơ Bản</h2>
+          <p class="text-xs sm:text-sm text-mauve mt-1">Tổng năng lượng mục tiêu: ~1,300 – 1,450 kcal/ngày • Ăn nhạt bớt muối để giảm tích nước</p>
+        </div>
+
+        <!-- 4 Daily Meals -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          ${mealCards
+            .map((mc) => {
+              const mState = state.meals[mc.key];
+              return `
+              <div class="glass-card rounded-2xl p-4 space-y-3 ${mState.done ? 'border-emerald-500/50' : ''}">
+                <div class="flex items-start justify-between gap-2">
+                  <div class="flex items-center gap-2.5">
+                    <span class="text-2xl">${mc.icon}</span>
+                    <div>
+                      <span class="text-[11px] font-bold text-gold-300">${mc.time} • ${mc.kcal}</span>
+                      <h3 class="text-sm font-bold text-white">${mc.title}</h3>
+                    </div>
+                  </div>
+                  <label class="flex items-center gap-1.5 text-xs cursor-pointer bg-white/10 px-2.5 py-1.5 rounded-xl">
+                    <input type="checkbox" ${mState.done ? 'checked' : ''} onchange="toggleMeal('${mc.key}')" class="accent-[#d4af37]" />
+                    <span>Đã ăn</span>
+                  </label>
+                </div>
+                <textarea onchange="updateMealNote('${mc.key}', this.value)" rows="2" class="w-full bg-white/5 border border-white/10 rounded-xl p-2.5 text-xs text-white/85 focus:outline-none focus:border-gold-400">${mState.note}</textarea>
+              </div>
+            `;
+            })
+            .join('')}
+        </div>
+
+        <!-- Snacking Schedule & Calorie Counter -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+          <!-- Rules -->
+          <div class="glass-card rounded-3xl p-5 space-y-3">
+            <h3 class="font-serif text-lg font-bold gold-gradient-text">Khung Giờ Được Phép Ăn Vặt</h3>
+            <div class="space-y-2.5 text-xs sm:text-sm">
+              <div class="p-3 rounded-2xl bg-emerald-950/50 border border-emerald-500/30">
+                <p class="font-bold text-emerald-300">✅ Khung 1 (09:30 – 10:00 sáng) — Tối đa 80–100 kcal</p>
+                <p class="text-white/75 text-xs mt-0.5">Áp dụng nếu bữa sáng bánh mì tiêu nhanh. Chọn trái cây ít ngọt hoặc sữa không đường.</p>
+              </div>
+              <div class="p-3 rounded-2xl bg-amber-950/50 border border-gold-500/35">
+                <p class="font-bold text-gold-300">✅ Khung 2 (15:00 – 16:30 chiều) — Tối đa 100–150 kcal</p>
+                <p class="text-white/75 text-xs mt-0.5">Ưu tiên 1 quả chuối mặc định, sữa chua không đường hoặc 10 hạt hạnh nhân.</p>
+              </div>
+              <div class="p-3 rounded-2xl bg-red-950/60 border border-red-500/40">
+                <p class="font-bold text-red-300">🚫 Khung Giờ Đỏ (Sau 20:00 tối) — 0 kcal</p>
+                <p class="text-white/75 text-xs mt-0.5">Tuyệt đối tránh bánh tráng, snack mặn vì gây tích nước nặng mặt sáng hôm sau.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Snack Counter -->
+          <div class="glass-card rounded-3xl p-5 flex flex-col justify-between space-y-4">
+            <div>
+              <div class="flex items-center justify-between">
+                <h3 class="font-serif text-lg font-bold gold-gradient-text">Hạn Mức Ăn Vặt Hôm Nay</h3>
+                <button onclick="resetSnacks()" class="text-xs text-mauve hover:text-gold-300 underline">Làm mới</button>
+              </div>
+              <div class="mt-3 flex items-baseline justify-between">
+                <span class="text-2xl font-extrabold ${isOver ? 'text-red-400' : 'text-white'}">${state.snackCalories} <span class="text-sm font-normal text-white/60">/ 150 kcal</span></span>
+                <span class="text-xs font-semibold ${isOver ? 'text-red-400' : 'text-emerald-400'}">${isOver ? '⚠️ Vượt hạn mức!' : 'An toàn'}</span>
+              </div>
+              <div class="w-full h-3 bg-white/10 rounded-full overflow-hidden mt-2">
+                <div class="h-full transition-all duration-300 ${isOver ? 'bg-red-500' : 'bg-gradient-to-r from-gold-500 to-emerald-400'}" style="width: ${snackPct}%"></div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="addSnack('1 quả chuối', 95)" class="p-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-semibold text-left">🍌 Chuối (+95 kcal)</button>
+              <button onclick="addSnack('Sữa chua không đường', 65)" class="p-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-semibold text-left">🥛 Sữa chua (+65 kcal)</button>
+              <button onclick="addSnack('Bánh quy nhỏ', 80)" class="p-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-semibold text-left">🍪 Bánh quy (+80 kcal)</button>
+              <button onclick="addSnack('10 hạt hạnh nhân', 70)" class="p-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs font-semibold text-left">🥜 Hạnh nhân (+70 kcal)</button>
+            </div>
+
+            <form onsubmit="addCustomSnack(event)" class="flex gap-2">
+              <input id="custom-snack-name" type="text" placeholder="Tên món ăn vặt..." class="flex-1 bg-white/5 border border-gold-500/25 rounded-xl px-3 py-2 text-xs text-white placeholder-white/40 focus:outline-none" />
+              <input id="custom-snack-kcal" type="number" min="1" placeholder="kcal" class="w-20 bg-white/5 border border-gold-500/25 rounded-xl px-2.5 py-2 text-xs text-white placeholder-white/40 focus:outline-none" />
+              <button type="submit" class="btn-gold px-3.5 py-2 rounded-xl text-xs">+ Cộng</button>
+            </form>
+          </div>
+        </div>
+      `;
+    }
+
+    function toggleMeal(key) {
+      state.meals[key].done = !state.meals[key].done;
+      saveState();
+      renderMealsTab();
+    }
+
+    function updateMealNote(key, val) {
+      state.meals[key].note = val;
+      saveState();
+    }
+
+    function addSnack(name, kcal) {
+      state.snackCalories += kcal;
+      state.snackLogs.push({ name, kcal });
+      saveState();
+      renderMealsTab();
+      showToast(`Đã cộng ${name} (+${kcal} kcal)`);
+    }
+
+    function addCustomSnack(e) {
+      e.preventDefault();
+      const name = document.getElementById('custom-snack-name').value.trim() || 'Ăn vặt';
+      const kcal = parseInt(document.getElementById('custom-snack-kcal').value, 10);
+      if (!kcal || kcal <= 0) return;
+      addSnack(name, kcal);
+    }
+
+    function resetSnacks() {
+      state.snackCalories = 0;
+      state.snackLogs = [];
+      saveState();
+      renderMealsTab();
+    }
+
+    /* ---------------- TAB 5: INTEGRATED GEMINI AI ASSISTANT ---------------- */
+    let aiLoading = false;
+
+    function renderAiTab() {
+      const el = document.getElementById('tab-ai');
+      const quickPrompts = [
+        'Mình lỡ ăn đồ mặn, làm sao giảm tích nước nhanh?',
+        'Gợi ý đổi món bữa trưa tầm 450 kcal dễ ăn',
+        'Tính calo giúp mình 1 ly trà sữa ít đường size M',
+        'Hôm nay mình hơi mỏi cơ, nên tập thế nào?',
+      ];
+
+      el.innerHTML = `
+        <div class="glass-card rounded-3xl p-4 sm:p-5 flex flex-col h-[75vh] sm:h-[78vh]">
+          <div class="pb-3 border-b border-gold-500/20 flex items-center justify-between">
+            <div>
+              <h2 class="font-serif text-xl font-bold gold-gradient-text">Trợ Lý AI Fit & Beauty</h2>
+              <p class="text-xs text-mauve">Hỏi đáp dinh dưỡng, tính calo, giảm tích nước & điều chỉnh bài tập</p>
+            </div>
+            <button onclick="clearAiChat()" class="text-xs text-white/50 hover:text-gold-300">Xóa chat</button>
+          </div>
+
+          <!-- Messages -->
+          <div id="ai-chat-box" class="flex-1 overflow-y-auto py-4 space-y-3 pr-1">
+            ${state.aiHistory
+              .map(
+                (m) => `
+              <div class="flex ${m.role === 'user' ? 'justify-end' : 'justify-start'}">
+                <div class="max-w-[85%] rounded-2xl px-4 py-3 text-xs sm:text-sm leading-relaxed whitespace-pre-wrap ${
+                  m.role === 'user'
+                    ? 'bg-gradient-to-br from-gold-500 to-gold-600 text-wine-950 font-medium'
+                    : 'bg-white/10 border border-gold-500/20 text-white/95'
+                }">${escapeHtml(m.text)}</div>
+              </div>
+            `
+              )
+              .join('')}
+            ${
+              aiLoading
+                ? `<div class="flex justify-start"><div class="bg-white/10 border border-gold-500/20 rounded-2xl px-4 py-3 text-xs text-gold-300 animate-pulse">✨ AI đang suy nghĩ...</div></div>`
+                : ''
+            }
+          </div>
+
+          <!-- Quick Chips -->
+          <div class="flex gap-2 overflow-x-auto pb-2.5 pt-1">
+            ${quickPrompts
+              .map(
+                (q) => `
+              <button onclick="sendAiPrompt('${q.replace(/'/g, "\\'")}')" class="shrink-0 px-3 py-1.5 rounded-full bg-wine-700/60 hover:bg-wine-700 border border-gold-500/30 text-[11px] text-gold-300 transition">
+                ${q}
+              </button>
+            `
+              )
+              .join('')}
+          </div>
+
+          <!-- Input -->
+          <form onsubmit="handleAiSubmit(event)" class="flex gap-2 pt-2 border-t border-gold-500/20">
+            <input id="ai-input" type="text" placeholder="Nhập câu hỏi về tập luyện, calo, món ăn..." class="flex-1 bg-white/5 border border-gold-500/30 rounded-2xl px-4 py-3 text-xs sm:text-sm text-white placeholder-white/40 focus:outline-none focus:border-gold-400" />
+            <button type="submit" ${aiLoading ? 'disabled' : ''} class="btn-gold px-5 py-3 rounded-2xl text-xs sm:text-sm disabled:opacity-50">Gửi</button>
+          </form>
+        </div>
+      `;
+
+      const chatBox = document.getElementById('ai-chat-box');
+      if (chatBox) chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function escapeHtml(str) {
+      return String(str).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function handleAiSubmit(e) {
+      e.preventDefault();
+      const input = document.getElementById('ai-input');
+      const text = input.value.trim();
+      if (!text || aiLoading) return;
+      input.value = '';
+      sendAiPrompt(text);
+    }
+
+    function clearAiChat() {
+      state.aiHistory = [defaultState().aiHistory[0]];
+      saveState();
+      renderAiTab();
+    }
+
+    async function sendAiPrompt(userText) {
+      if (aiLoading) return;
+      state.aiHistory.push({ role: 'user', text: userText });
+      aiLoading = true;
+      saveState();
+      renderAiTab();
+
+      const systemPrompt =
+        'Bạn là Trợ Lý AI Fit & Beauty thân thiện, am hiểu thể hình, massage giảm nọng/tích nước và dinh dưỡng Việt Nam trong app Velvet Burn 30. Trả lời bằng tiếng Việt ngắn gọn, dễ áp dụng, khoa học, tích cực và thực tế (ưu tiên món ăn nhà dễ tìm, không dùng dụng cụ tập phức tạp).';
+
+      const apiKey = '';
+      const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+      const payload = {
+        contents: [{ parts: [{ text: userText }] }],
+        systemInstruction: { parts: [{ text: systemPrompt }] },
+      };
+
+      let reply = '';
+      const delays = [1000, 2000, 4000];
+      for (let attempt = 0; attempt <= delays.length; attempt++) {
+        try {
+          const res = await fetch(apiUrl, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          const data = await res.json();
+          const txt = data?.candidates?.[0]?.content?.parts?.[0]?.text;
+          if (txt) {
+            reply = txt;
+            break;
+          }
+          throw new Error('Empty response');
+        } catch (err) {
+          if (attempt < delays.length) {
+            await new Promise((r) => setTimeout(r, delays[attempt]));
+          } else {
+            reply =
+              'Hiện tại kết nối AI đang bận nhẹ. Mẹo nhanh cho bạn: uống thêm 1 ly nước ấm, ăn 1 quả chuối giàu Kali để giảm tích nước, và duy trì 15 phút tập đều đặn hôm nay nhé! Bạn thử gửi lại sau giây lát.';
+          }
+        }
+      }
+
+      aiLoading = false;
+      state.aiHistory.push({ role: 'ai', text: reply });
+      saveState();
+      renderAiTab();
+    }
+
+    /* ---------------------------------------------------------
+       8. 7-MODEL GALLERY MODAL
+       --------------------------------------------------------- */
+    function openModelGallery() {
+      const grid = document.getElementById('model-modal-grid');
+      const curId = getTodayCoachId();
+      grid.innerHTML = COACH_MODELS.map(
+        (m, idx) => `
+        <div class="glass-card-soft rounded-2xl p-4 flex items-center gap-4 ${curId === m.id ? 'border-gold-400 ring-1 ring-gold-400/50' : ''}">
+          <div class="w-20 h-20 shrink-0 bg-white/10 rounded-2xl p-1 cursor-pointer" onclick="playModelSfx('${m.id}')">
+            ${renderCoachSVG(m.id, 'jumping_jack', idx)}
+          </div>
+          <div class="flex-1 min-w-0">
+            <h3 class="text-sm font-bold text-white truncate">${m.name}</h3>
+            <p class="text-[11px] text-white/70 mt-0.5">${m.tagline}</p>
+            <div class="flex gap-2 mt-2.5">
+              <button onclick="playModelSfx('${m.id}')" class="px-2.5 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] font-semibold">🔊 ${m.sfxLabel}</button>
+              <button onclick="selectModelForToday('${m.id}')" class="px-2.5 py-1 rounded-lg ${
+                curId === m.id ? 'bg-emerald-500/30 text-emerald-300' : 'bg-gold-500/20 text-gold-300 hover:bg-gold-500/30'
+              } text-[11px] font-bold">
+                ${curId === m.id ? '✓ Đang dùng' : 'Chọn Coach'}
+              </button>
+            </div>
+          </div>
+        </div>
+      `
+      ).join('');
+      document.getElementById('model-modal').classList.remove('hidden');
+    }
+
+    function closeModelGallery() {
+      document.getElementById('model-modal').classList.add('hidden');
+    }
+
+    function selectModelForToday(id) {
+      state.dayModels[state.currentDay] = id;
+      saveState();
+      playModelSfx(id);
+      openModelGallery();
+      renderCurrentTab();
+    }
+
+    /* ---------------------------------------------------------
+       9. ACTIVE WORKOUT & MASSAGE PLAYER (BASIC HIGH-CONTRAST)
+       --------------------------------------------------------- */
+    let player = {
+      active: false,
+      mode: 'workout', // 'workout' | 'massage'
+      dayNum: 1,
+      title: '',
+      items: [],
+      index: 0,
+      phase: 'work', // 'work' | 'rest'
+      timeLeft: 0,
+      paused: false,
+      coachId: 'pingu',
+      timerId: null,
+    };
+
+    function startWorkoutDay(dayNum) {
+      const d = THIRTY_DAY_PLAN[dayNum - 1];
+      player = {
+        active: true,
+        mode: 'workout',
+        dayNum,
+        title: `Ngày ${dayNum}: ${d.title}`,
+        items: d.exercises,
+        index: 0,
+        phase: 'work',
+        timeLeft: d.exercises[0].duration,
+        paused: false,
+        coachId: state.dayModels[dayNum] || getTodayCoachId(),
+        timerId: null,
+      };
+      openPlayerUI();
+    }
+
+    function startMassageRoutine(startIndex = 0) {
+      player = {
+        active: true,
+        mode: 'massage',
+        dayNum: state.currentDay,
+        title: 'Massage Mặt, Cổ, Vai, Gáy',
+        items: MASSAGE_ROUTINE,
+        index: startIndex,
+        phase: 'work',
+        timeLeft: MASSAGE_ROUTINE[startIndex].duration,
+        paused: false,
+        coachId: getTodayCoachId(),
+        timerId: null,
+      };
+      openPlayerUI();
+    }
+
+    function openPlayerUI() {
+      document.getElementById('main-shell').classList.add('hidden');
+      document.getElementById('player-screen').classList.remove('hidden');
+      document.getElementById('player-body').classList.remove('hidden');
+      document.getElementById('player-complete').classList.add('hidden');
+      applyPlayerTheme();
+      renderPlayerFrame();
+      if (state.soundEnabled) playModelSfx(player.coachId);
+      startPlayerInterval();
+    }
+
+    function closePlayer() {
+      clearInterval(player.timerId);
+      player.active = false;
+      document.getElementById('player-screen').classList.add('hidden');
+      document.getElementById('main-shell').classList.remove('hidden');
+      renderCurrentTab();
+    }
+
+    function applyPlayerTheme() {
+      const scr = document.getElementById('player-screen');
+      const box = document.getElementById('player-coach-box');
+      const info = document.getElementById('player-info-card');
+      const btn = document.getElementById('btn-player-theme');
+      if (state.playerDarkBasic) {
+        scr.className = 'fixed inset-0 z-50 overflow-y-auto transition-colors duration-200 bg-[#141414] text-[#F5F5F5]';
+        box.className = 'relative mx-auto w-full max-w-sm rounded-3xl border-2 border-white/15 bg-[#1F1F1F] p-4 flex flex-col items-center justify-center min-h-[220px]';
+        info.className = 'rounded-2xl border border-white/15 bg-[#1F1F1F] p-4 space-y-3 text-sm';
+        btn.textContent = '☀️';
+      } else {
+        scr.className = 'fixed inset-0 z-50 overflow-y-auto transition-colors duration-200 bg-[#FAF9F6] text-[#1A1A1A]';
+        box.className = 'relative mx-auto w-full max-w-sm rounded-3xl border-2 border-black/10 bg-white shadow-sm p-4 flex flex-col items-center justify-center min-h-[220px]';
+        info.className = 'rounded-2xl border border-black/10 bg-white p-4 space-y-3 text-sm';
+        btn.textContent = '🌙';
+      }
+      document.getElementById('btn-player-sound').textContent = state.soundEnabled ? '🔊' : '🔇';
+    }
+
+    function togglePlayerTheme() {
+      state.playerDarkBasic = !state.playerDarkBasic;
+      saveState();
+      applyPlayerTheme();
+    }
+
+    function togglePlayerSound() {
+      state.soundEnabled = !state.soundEnabled;
+      saveState();
+      applyPlayerTheme();
+    }
+
+    function cyclePlayerCoach() {
+      const idx = COACH_MODELS.findIndex((m) => m.id === player.coachId);
+      const next = COACH_MODELS[(idx + 1) % COACH_MODELS.length];
+      player.coachId = next.id;
+      if (state.soundEnabled) playModelSfx(next.id);
+      renderPlayerFrame();
+    }
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function renderPlayerFrame() {
+      const item = player.items[player.index];
+      const coach = getModelById(player.coachId);
+      const pct = Math.round(((player.index + (player.phase === 'rest' ? 0.5 : 0)) / player.items.length) * 100);
+
+      document.getElementById('player-session-title').textContent = player.title;
+      document.getElementById('player-step-counter').textContent = `Động tác ${player.index + 1} / ${player.items.length}`;
+      document.getElementById('player-progress-bar').style.width = `${pct}%`;
+
+      const badge = document.getElementById('player-phase-badge');
+      if (player.phase === 'rest') {
+        badge.textContent = 'NGHỈ CHUẨN BỊ BÀI TIẾP THEO';
+        badge.className = 'inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-emerald-600 text-white mb-2';
+        const nextItem = player.items[player.index + 1];
+        document.getElementById('player-move-name').textContent = nextItem ? `Tiếp theo: ${nextItem.name}` : 'Sắp hoàn thành!';
+        document.getElementById('player-move-sub').textContent = 'Hít thở sâu, thả lỏng cơ và chuẩn bị tư thế';
+        document.getElementById('player-coach-svg').innerHTML = renderCoachSVG(player.coachId, 'idle', player.index);
+      } else {
+        badge.textContent = player.mode === 'massage' ? 'ĐANG MASSAGE' : 'ĐANG TẬP';
+        badge.className = 'inline-block px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-[#5e1128] text-[#f5d78e] mb-2';
+        document.getElementById('player-move-name').textContent = item.name;
+        document.getElementById('player-move-sub').textContent = `${item.en} • ${item.zone}`;
+        document.getElementById('player-coach-svg').innerHTML = renderCoachSVG(player.coachId, item.animType, player.index);
+      }
+
+      document.getElementById('player-coach-label').textContent = `Coach: ${coach.name}`;
+      document.getElementById('player-timer').textContent = formatTime(player.timeLeft);
+      document.getElementById('btn-play-pause').textContent = player.paused ? '▶ Tiếp tục' : '⏸ Tạm dừng';
+
+      const displayItem = player.phase === 'rest' && player.items[player.index + 1] ? player.items[player.index + 1] : item;
+      document.getElementById('player-steps').innerHTML = displayItem.steps.map((s) => `<li>${s}</li>`).join('');
+      document.getElementById('player-tips').textContent = displayItem.tips;
+      document.getElementById('player-yt-link').href = `https://www.youtube.com/results?search_query=${encodeURIComponent(displayItem.youtubeQuery)}`;
+    }
+
+    function startPlayerInterval() {
+      clearInterval(player.timerId);
+      player.timerId = setInterval(() => {
+        if (player.paused) return;
+        player.timeLeft--;
+        if (player.timeLeft > 0 && player.timeLeft <= 3 && state.soundEnabled) {
+          playCountdownBeep(false);
+        }
+        if (player.timeLeft <= 0) {
+          advancePlayerPhase();
+        } else {
+          document.getElementById('player-timer').textContent = formatTime(player.timeLeft);
+        }
+      }, 1000);
+    }
+
+    function advancePlayerPhase() {
+      const curItem = player.items[player.index];
+      if (player.phase === 'work' && curItem.rest > 0 && player.index < player.items.length - 1) {
+        player.phase = 'rest';
+        player.timeLeft = curItem.rest;
+        if (state.soundEnabled) playCountdownBeep(true);
+        renderPlayerFrame();
+      } else if (player.index < player.items.length - 1) {
+        player.index++;
+        player.phase = 'work';
+        player.timeLeft = player.items[player.index].duration;
+        if (state.soundEnabled) playModelSfx(player.coachId);
+        renderPlayerFrame();
+      } else {
+        finishPlayerSession();
+      }
+    }
+
+    function finishPlayerSession() {
+      clearInterval(player.timerId);
+      if (state.soundEnabled) playCelebrationChime();
+
+      if (player.mode === 'workout') {
+        if (!state.completedDays.includes(player.dayNum)) {
+          state.completedDays.push(player.dayNum);
+        }
+        if (player.dayNum === state.currentDay && state.currentDay < 30) {
+          state.currentDay++;
+        }
+        const g1 = state.goals.find((g) => g.id === 'g1');
+        if (g1) g1.done = true;
+      } else {
+        const g2 = state.goals.find((g) => g.id === 'g2');
+        if (g2) g2.done = true;
+      }
+      saveState();
+
+      document.getElementById('player-body').classList.add('hidden');
+      document.getElementById('player-complete').classList.remove('hidden');
+      document.getElementById('player-progress-bar').style.width = '100%';
+      document.getElementById('complete-coach-svg').innerHTML = renderCoachSVG(player.coachId, 'jumping_jack', 0);
+      document.getElementById('complete-title').textContent =
+        player.mode === 'workout' ? `Chúc mừng hoàn thành Ngày ${player.dayNum}!` : 'Hoàn thành Massage Mặt & Cổ!';
+      document.getElementById('complete-desc').textContent =
+        player.mode === 'workout'
+          ? 'Mục tiêu tập luyện hôm nay đã được tự động tích xanh. Hãy uống thêm 1 ly nước lọc để cơ thể phục hồi nhé!'
+          : 'Gương mặt đã được thư giãn và khơi thông bạch huyết. Mục tiêu Massage hôm nay đã được tự động tích xanh!';
+    }
+
+    function togglePlayPause() {
+      player.paused = !player.paused;
+      document.getElementById('btn-play-pause').textContent = player.paused ? '▶ Tiếp tục' : '⏸ Tạm dừng';
+    }
+
+    function addTenSeconds() {
+      player.timeLeft += 10;
+      document.getElementById('player-timer').textContent = formatTime(player.timeLeft);
+    }
+
+    function playerNext() {
+      if (player.index < player.items.length - 1) {
+        player.index++;
+        player.phase = 'work';
+        player.timeLeft = player.items[player.index].duration;
+        if (state.soundEnabled) playModelSfx(player.coachId);
+        renderPlayerFrame();
+      } else {
+        finishPlayerSession();
+      }
+    }
+
+    function playerPrev() {
+      if (player.index > 0) {
+        player.index--;
+        player.phase = 'work';
+        player.timeLeft = player.items[player.index].duration;
+        renderPlayerFrame();
+      }
+    }
+
+    // Initialize App
+    switchTab('home');
+  </script>
+</body>
+</html>
